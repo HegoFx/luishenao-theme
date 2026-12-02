@@ -7,6 +7,7 @@ Lee esto antes de investigar. Actualízalo cuando confirmes algo nuevo del servi
 - Dominio final desde el 25 nov 2026: https://closetleadgen.com (sigue en el sitio WP que antes era el staging, carpeta `navajowhite-whale-731377.hostingersite.com`, `blog_public`=0 hasta el lanzamiento). El dominio temporal y luishenaoai.online redirigen 301 al nuevo (`functions.php` + redirección de Hostinger). El dominio se conectó con el conector de Hostinger (dominio parqueado + SSL); `.github/workflows/wp-domain.yml` cambia las URLs de la base con backup y no corre si el dominio nuevo no sirve HTTPS.
 - Diseño y efectos en el tema; el contenido vive en páginas de WordPress armadas con los patterns de `/patterns`.
 - Estilo de escritura del usuario: nunca usar "—" en textos.
+- "HF" siempre es Higgsfield (generación de imágenes), nunca Hugging Face. El secret `HF_TOKEN` = `KEY_ID:KEY_SECRET` de Higgsfield, lo usa `wound-images.yml` (rama `claude/nifty-ritchie-137g4z`).
 
 ## Deploy
 - Push a `main` → `.github/workflows/deploy.yml` → rsync por SSH de esta carpeta a `THEME_PATH`. Solo toca el tema.
