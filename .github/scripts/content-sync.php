@@ -115,7 +115,7 @@ function lh_sync_upsert( array $it, $existing_id, $backup_dir, array &$report ) 
 	if ( $existing_id ) {
 		$current = get_post_field( 'post_content', $existing_id );
 		$stored  = get_post_meta( $existing_id, '_lh_sync_hash', true );
-		if ( $stored && md5( $current ) !== $stored ) {
+		if ( $stored && md5( $current ) !== $stored && 'true' !== getenv( 'LH_FORCE' ) ) {
 			$report[] = array( $it['lang'], $it['type'], $it['slug'] ?? '', get_permalink( $existing_id ), 'OMITIDO: editado en WordPress' );
 			return 0;
 		}
