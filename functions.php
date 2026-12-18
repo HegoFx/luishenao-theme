@@ -203,21 +203,32 @@ require get_theme_file_path( 'inc/ui.php' );
 require get_theme_file_path( 'inc/seo.php' );
 
 /**
- * [lh_contacto]: WhatsApp, correo e Instagram desde inc/offer.php. Solo va en la página de gracias
- * (regla v6: una sola acción en la landing; otros canales después de agendar).
+ * [lh_contacto]: correo e Instagram desde inc/offer.php, solo si están llenos (sin WhatsApp en la página).
+ * Va en la página de gracias. Si no hay ningún dato, no imprime nada.
  */
 add_shortcode( 'lh_contacto', function () {
-	$o   = lh_offer();
-	$rows = array(
-		array( 'WhatsApp', $o['whatsapp'] ? 'https://wa.me/' . $o['whatsapp'] : '', $o['whatsapp'] ? '+' . $o['whatsapp'] : '' ),
-		array( lh_is_en() ? 'Email' : 'Correo', $o['email'] ? 'mailto:' . $o['email'] : '', $o['email'] ),
-		array( 'Instagram', $o['instagram'], $o['instagram'] ? preg_replace( '#^https?://(www\.)?instagram\.com/#', '@', untrailingslashit( $o['instagram'] ) ) : '' ),
-	);
-	$out = '<ul class="lh-contact">';
-	foreach ( $rows as $r ) {
-		$out .= '<li><span>' . esc_html( $r[0] ) . '</span>' . ( $r[1] ? '<a href="' . esc_url( $r[1] ) . '" target="_blank" rel="noopener">' . esc_html( $r[2] ) . '</a>' : lh_confirm( $r[0] ) ) . '</li>';
+	$o    = lh_offer();
+	$rows = array();
+	if ( $o['email'] ) {
+		$rows[] = '<li><span>' . ( lh_is_en() ? 'Email' : 'Correo' ) . '</span><a href="mailto:' . esc_attr( $o['email'] ) . '">' . esc_html( $o['email'] ) . '</a></li>';
 	}
-	return $out . '</ul>';
+	if ( $o['instagram'] ) {
+		$rows[] = '<li><span>Instagram</span><a href="' . esc_url( $o['instagram'] ) . '" target="_blank" rel="noopener">' . esc_html( preg_replace( '#^https?://(www\.)?instagram\.com/#', '@', untrailingslashit( $o['instagram'] ) ) ) . '</a></li>';
+	}
+	return $rows ? '<ul class="lh-contact">' . implode( '', $rows ) . '</ul>' : '';
+} );
+
+/** [lh_social]: enlaces de texto discretos del footer (Instagram, correo). Vacío si no hay datos. */
+add_shortcode( 'lh_social', function () {
+	$o   = lh_offer();
+	$out = '';
+	if ( $o['instagram'] ) {
+		$out .= ' · <a href="' . esc_url( $o['instagram'] ) . '" target="_blank" rel="noopener">Instagram</a>';
+	}
+	if ( $o['email'] ) {
+		$out .= ' · <a href="mailto:' . esc_attr( $o['email'] ) . '">' . esc_html( $o['email'] ) . '</a>';
+	}
+	return $out;
 } );
 
 /* One host only: staging address, www and any alias send visitors (301) to the site's own address (home). */

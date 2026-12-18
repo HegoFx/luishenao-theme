@@ -3,43 +3,42 @@ title: Condiciones de las garantías
 excerpt: Qué cubre cada una de las 3 garantías del Sistema de Estimates para Custom Closets, desde cuándo cuentan los plazos y qué no incluyen.
 pair: guarantee-terms
 ---
-Última actualización: 24 de noviembre de 2026. Texto en revisión legal [CONFIRM revisión de abogado de EE. UU.].
+Última actualización: 18 de diciembre de 2026.
 
-No garantizamos ventas ni ingresos. Estas son las condiciones completas de las 3 garantías que aparecen en la página.
+No se garantizan ventas ni ingresos. Estas son las condiciones de las 3 garantías que aparecen en la página, en palabras simples.
 
-## 1. Anuncios al aire en 21 días, o te devuelvo el primer mes
+## 1. Anuncios en vivo en 21 días, o te devuelvo tu primer mes
 
-- "Al aire" significa anuncios activos y aprobados por Meta.
-- Los 21 días cuentan desde que me das los accesos y la información de tu negocio.
-- Si no se cumple, te devuelvo el primer mes y quedas libre del mínimo de 3 meses.
-- Si Meta rechaza algo por el tipo de negocio o por el historial de tu cuenta, el plazo se pausa mientras se resuelve [CONFIRM].
-- Apruebas los creativos en máximo 3 días hábiles [CONFIRM plazo]. Los días de espera no cuentan.
+- "En vivo" significa anuncios activos y aprobados por Meta.
+- Los 21 días empiezan a contar cuando me entregas tus accesos y la información que necesito, incluidos los datos de tu negocio para registrar tus mensajes de texto.
+- Si no se cumple, te devuelvo tu primer mes y quedas libre del mínimo de 3 meses. Solo devuelvo lo que me pagaste a mí.
+- Si tu lanzamiento está por salir y necesito unos días más, te lo pido y tú decides.
+- "Sistema completo funcionando en unos 21 días" es lo que busco, no la garantía. La garantía es anuncios en vivo en 21 días.
 
-## 2. 20 homeowners prefiltrados en 60 días, o el tercer mes es gratis
+## 2. 17 homeowners prefiltrados en 60 días, o el tercer mes de servicio es gratis
 
-Un homeowner prefiltrado es una persona que:
+Un homeowner prefiltrado es alguien que:
 
-- Es dueña de la vivienda.
-- Está dentro de tu zona de servicio.
-- Dejó un teléfono y un correo válidos.
-- Respondió en el formulario su rango de presupuesto, el tipo de proyecto (walk-in, reach-in, garage, pantry u otro) y cuándo quiere hacerlo.
+- Es dueño de la casa.
+- Vive en tu zona.
+- Llenó el formulario completo, con el producto y el presupuesto para instalarlo.
+- Tiene teléfono y correo válidos: el teléfono recibe el mensaje y el correo no rebota.
 
-Si en el arranque fijas un presupuesto mínimo, solo cuentan los que lo cumplen [CONFIRM si hay un piso por defecto].
+El presupuesto mínimo se define contigo por producto.
 
-No cuentan: duplicados, números falsos o desconectados, personas fuera de tu zona, inquilinos, y homeowners que no contactaste en 48 horas.
+- Los 60 días empiezan a contar desde el día en que tus anuncios salen al aire, con la pauta de $1,200 al mes activa.
+- Si en ese tiempo te llegan menos de 17 homeowners prefiltrados, tu tercer mes de servicio es gratis. La pauta no está incluida en ese mes; esa parte la pones tú.
+- Cuenta los homeowners que te llegan a ti, no cómo optimiza Meta.
+- No incluye estimates agendados, ventas ni ingresos.
 
-- Los 60 días cuentan desde que tus anuncios salen al aire, no desde la firma.
-- Requiere una pauta mínima de $1,200 al mes, activa y sin pausas, y que no edites ni apagues anuncios por tu cuenta.
-- Si no se cumple, el tercer mes es gratis y se aplica como crédito en esa factura.
-- No incluye estimates agendados, ventas ni ingresos. Yo te entrego el homeowner; agendar el estimate es trabajo tuyo.
+## 3. Tu cuenta, tus anuncios, tus contactos
 
-## 3. Tu cuenta, tus anuncios y tu CRM son tuyos
+- Tu cuenta de anuncios y tus creativos son tuyos.
+- Tus contactos se pueden exportar.
+- El primer año tu CRM va incluido y puedes seguir usándolo aunque canceles.
+- Te llevas tus contactos, tus anuncios, tus creativos y la plantilla de automatizaciones.
+- Pasado el año, la plataforma la pagas tú o lo arreglas conmigo.
 
-- La cuenta de anuncios y todos los anuncios que hicimos son tuyos. Si te vas, te los llevas.
-- El CRM funciona en mi cuenta durante tu primer año y va incluido. Si te vas antes, lo conservas hasta que termine ese año.
-- Puedes exportar tus contactos cuando quieras.
-- Después del primer año, si quieres seguir con el CRM, lo coordinamos y se cotiza aparte [CONFIRM monto].
+## Acuerdo
 
-## Compromiso
-
-Mínimo 3 meses. Después sigues mes a mes y cancelas avisando con 30 días.
+3 meses para arrancar: el mes 1 lo construyo y lo lanzo, y los meses 2 y 3 lo validamos. Después se renueva por 3 meses más. No hay mes a mes.

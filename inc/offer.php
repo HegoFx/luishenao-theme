@@ -1,70 +1,66 @@
 <?php
 /**
- * OFERTA v6: única fuente de datos variables (precio por escalera, cupos, contacto, calendario).
+ * OFERTA v9 (copy v2, dic 2026): única fuente de datos variables (precio, cupos, plazos, contacto, calendario).
  * Lo usan los patterns, seo.php (JSON-LD y llms.txt) y la página de gracias.
  *
- * Para cambiar cupos: edita 'spots_taken' y haz push. El deploy vuelve a armar las páginas
- * (content-sync). Un valor vacío ('') se muestra como placeholder visible "[CONFIRM]".
+ * Un solo precio de fundador (sin escalera), cupos reales. Para cambiar cupos: edita 'spots_taken'
+ * y haz push; el deploy vuelve a armar las páginas (content-sync). Un valor vacío ('') en contacto,
+ * videos o calendario OCULTA ese bloque; nunca se inventa un dato.
  */
 
 function lh_offer() {
 	return array(
+		'mechanism'    => 'Estimates Flow',
+		// Precio de fundador al mes. Registro de decisiones v16 (11 dic 2026): USD 699.
+		'price'        => 699,
+		'spots_total'  => 5,
 		// Clientes activos HOY. Se edita a mano. Nunca un contador falso.
-		'spots_taken' => 0,
-		'tiers'       => array(
-			array( 'from' => 1, 'to' => 5, 'price' => 499 ),
-			array( 'from' => 6, 'to' => 10, 'price' => 699 ),
-			array( 'from' => 11, 'to' => null, 'price' => 799 ),
-		),
-		'min_spend'   => 1200, // pauta mínima al mes, directo a Meta
-		'min_months'  => 3,
-		'crm_value'   => 1200, // valor de referencia del CRM al año
+		'spots_taken'  => 0,
+		'min_spend'    => 1200, // pauta al mes, directo a Meta
+		'min_months'   => 3,
+		'homeowners'   => 17,   // homeowners prefiltrados garantizados
+		'guar_days'    => 60,
+		'impl_days'    => 21,
+		'zone_miles'   => 20,
+		'ads_per_month' => 4,
 
-		// Calendario de GoHighLevel: URL del widget (src del iframe). [CONFIRM]
-		'calendar'    => '',
-		// Solo se muestran en la página de gracias. [CONFIRM]
-		'whatsapp'    => '', // internacional sin + ni espacios, ej. 573001234567
-		'email'       => '',
-		'instagram'   => '', // https://instagram.com/usuario
+		// Todo botón de la landing abre el mismo formulario (#agendar). URLs de GoHighLevel. [CONFIRM]
+		// Si 'form' está vacío se muestra solo 'calendar'; si ambos están vacíos, un aviso neutro.
+		'form'         => '', // src del iframe del formulario "Agenda una llamada corta"
+		'calendar'     => '', // src del iframe del calendario (aparece al enviar el formulario)
+		'consent'      => array( 'es' => '', 'en' => '' ), // [CONFIRM] texto de consentimiento; vacío = texto neutro
 
-		// Reels de Instagram con análisis de anuncios de closets (URL del reel). Vacío = espacio reservado. [CONFIRM]
-		'videos'      => array( '', '', '' ),
+		// Contacto: vacío = no se muestra. Sin WhatsApp en ninguna página.
+		'email'        => '', // [CONFIRM] correo de contacto (gracias y footer)
+		'instagram'    => '', // https://instagram.com/usuario (enlace de texto en "Quién soy" y footer)
 
-		// Términos pendientes de confirmar: vacíos se muestran como [CONFIRM].
-		'confirm'     => array(
-			'es' => array(
-				'crm_renewal' => '', // monto de renovación del CRM después del año 1
-			),
-			'en' => array(
-				'crm_renewal' => '',
-			),
+		// Prueba breve: introducción y enlaces a los 5 videos de análisis de anuncios. Vacío = oculto. [CONFIRM]
+		'proof_intro'  => array( 'es' => '', 'en' => '' ),
+		'videos'       => array( '', '', '', '', '' ),
+
+		// Nota sobre el registro de SMS con las operadoras (FAQ 6). Vacío = no se muestra. [CONFIRM]
+		'sms_note'     => array( 'es' => '', 'en' => '' ),
+
+		// Frase legal. Sin revisión de abogado (decisión de Luis).
+		'legal'        => array(
+			'es' => 'No se garantizan ventas ni ingresos. Las garantías aplican según las condiciones escritas en esta página.',
+			'en' => 'No sales or revenue are guaranteed. The guarantees apply under the conditions written on this page.',
 		),
-		// Frase legal v7 (24 nov 2026). Revisión de abogado de EE. UU. antes de lanzar [CONFIRM].
-		'legal'       => array(
-			'es' => 'No garantizamos ventas ni ingresos. Las garantías aplican según las condiciones de nuestra página de Condiciones de las garantías.',
-			'en' => "We don't guarantee sales or revenue. Guarantees apply under the conditions listed in our Guarantee Terms.",
-		),
-		'terms_url'   => array( 'es' => '/condiciones-garantias/', 'en' => '/en/guarantee-terms/' ),
+		'terms_url'    => array( 'es' => '/condiciones-garantias/', 'en' => '/en/guarantee-terms/' ),
 	);
 }
 
 /**
- * Precio vigente, cupos que quedan en ese nivel y precio siguiente, calculados desde spots_taken.
+ * Precio vigente y cupos. Una sola tarifa de fundador.
  */
 function lh_pricing() {
 	$o    = lh_offer();
-	$next = $o['spots_taken'] + 1;
-	foreach ( $o['tiers'] as $i => $t ) {
-		if ( $next >= $t['from'] && ( null === $t['to'] || $next <= $t['to'] ) ) {
-			return array(
-				'index'     => $i,
-				'tier'      => $t,
-				'next_tier' => $o['tiers'][ $i + 1 ] ?? null,
-				'size'      => null === $t['to'] ? null : $t['to'] - $t['from'] + 1,
-				'left'      => null === $t['to'] ? null : $t['to'] - $o['spots_taken'],
-			);
-		}
-	}
+	$left = max( 0, $o['spots_total'] - $o['spots_taken'] );
+	return array(
+		'tier' => array( 'price' => $o['price'] ),
+		'size' => $o['spots_total'],
+		'left' => $left,
+	);
 }
 
 /** $1,200 */
@@ -72,7 +68,31 @@ function lh_usd( $n ) {
 	return '$' . number_format( (float) $n );
 }
 
-/** Placeholder visible para datos pendientes (mismo estilo que los placeholders de imagen). */
+/** Variables de texto: {price}, {budget}, {guar_home}, {guar_days}, {impl_days}, {months}, {zone}, {spots_total}, {spots_left}, {mechanism}. */
+function lh_vars() {
+	$o = lh_offer();
+	$p = lh_pricing();
+	return array(
+		'{price}'       => lh_usd( $o['price'] ),
+		'{budget}'      => lh_usd( $o['min_spend'] ),
+		'{guar_home}'   => (string) $o['homeowners'],
+		'{guar_days}'   => (string) $o['guar_days'],
+		'{impl_days}'   => (string) $o['impl_days'],
+		'{months}'      => (string) $o['min_months'],
+		'{zone}'        => (string) $o['zone_miles'],
+		'{spots_total}' => (string) $o['spots_total'],
+		'{spots_left}'  => (string) $p['left'],
+		'{ads}'         => (string) $o['ads_per_month'],
+		'{mechanism}'   => $o['mechanism'],
+	);
+}
+
+/** Reemplaza las variables en un texto (sin escapar). */
+function lh_f( $s ) {
+	return strtr( $s, lh_vars() );
+}
+
+/** Placeholder visible para datos pendientes (solo staging; no usar en datos que deben ocultarse). */
 function lh_confirm( $label ) {
 	return '<span class="lh-confirm">[CONFIRM] ' . esc_html( $label ) . '</span>';
 }

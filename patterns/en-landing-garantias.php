@@ -1,15 +1,15 @@
 <?php
 /**
- * Title: Landing EN · The 3 guarantees
+ * Title: Landing EN · Las 3 garantías
  * Slug: luishenao/en-landing-garantias
  * Categories: lh-home, lh-secciones
- * Description: The 3 guarantees of the v6 offer and the legal line (inc/offer.php), English.
+ * Description: Las 3 garantías del copy v2 con sus remedios y la frase legal. Plazos y cifras salen de inc/offer.php.
  */
 $lh_o = lh_offer();
 $lh_g = array(
-	array( 'Live in 21 days, or your first month back', 'If your ads aren\'t live and approved within 21 days, we refund your first month and you\'re free from the 3-month minimum. The 21 days start when you\'ve sent us your account access and business info.' ),
-	array( '20 pre-qualified homeowners in 60 days, or month 3 is free', 'If you don\'t get 20 pre-qualified homeowners within 60 days of your ads going live, your third month is on us. Requires at least $1,200/month in active ad spend.' ),
-	array( 'Your ad account, your ads and your CRM are yours', 'If you leave, you keep your ad account and every ad we made. Your CRM is included for your first year, and you keep it until that year ends even if you leave earlier. You can export your contacts anytime.' ),
+	array( 'Ads live in {impl_days} days, or your first month back', 'If your ads aren\'t live in {impl_days} days, I refund your first month ({price}) and you\'re free of the {months}-month minimum. The {impl_days} days start counting when you hand me your access and the information I need, including your business details so your text messages can be registered. I refund only what you paid me. If your launch is about to go out and I need a few more days, I\'ll ask you, and you decide.' ),
+	array( '{guar_home} pre-qualified homeowners in {guar_days} days', 'Your {guar_days} days start counting from the day your ads go live, with the {budget} monthly ad budget active. If fewer than {guar_home} pre-qualified homeowners reach you in that time, your third month of service is free. The ad budget is not included in that month; that part is yours. This counts homeowners delivered to you, not how Meta optimizes.' ),
+	array( 'Your account, your ads, your contacts', 'Your ad account and your creatives are yours. Your contacts can be exported. The first year your CRM is included and you can keep using it even if you cancel. You take your contacts, your ads, your creatives and the automation template. After year one, you pay for the platform or arrange it with me.' ),
 );
 ?>
 <!-- wp:group {"tagName":"section","align":"full","anchor":"guarantees","className":"lh-sec lh-dark lh-guarantees"} -->
@@ -19,7 +19,7 @@ $lh_g = array(
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"lh-title lh-r-mask"} -->
-<h2 class="wp-block-heading lh-title lh-r-mask">Three guarantees, <em>in writing.</em></h2>
+<h2 class="wp-block-heading lh-title lh-r-mask">I'd rather carry the risk <em>than ask you to.</em></h2>
 <!-- /wp:heading -->
 
 <!-- wp:html -->
@@ -33,17 +33,21 @@ $lh_g = array(
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php echo esc_html( $g[0] ); ?></h3>
+<h3 class="wp-block-heading"><?php echo esc_html( lh_f( $g[0] ) ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><?php echo esc_html( $g[1] ); ?><?php if ( 1 === $i ) : ?> <a href="/en/guarantee-terms/">See what counts as pre-qualified →</a><?php endif; ?></p>
+<p><?php echo esc_html( lh_f( $g[1] ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><?php endforeach; ?></div>
 <!-- /wp:group -->
 
+<!-- wp:paragraph {"className":"lh-intro lh-r lh-close"} -->
+<p class="lh-intro lh-r lh-close">Fair enough?</p>
+<!-- /wp:paragraph -->
+
 <!-- wp:paragraph {"className":"lh-fine lh-r"} -->
-<p class="lh-fine lh-r"><?php echo esc_html( $lh_o['legal']['en'] ); ?></p>
+<p class="lh-fine lh-r"><?php echo esc_html( $lh_o['legal']['en'] ); ?> <a href="<?php echo esc_url( $lh_o['terms_url']['en'] ); ?>">See the full terms →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

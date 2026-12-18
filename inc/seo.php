@@ -21,25 +21,25 @@ function lh_seo( $lang = null ) {
 		'lang'        => 'en',
 		'locale'      => 'en_US',
 		'home_title'  => 'Meta Ads for Custom Closet Companies in the US | Luis Henao',
-		'home_desc'   => 'Custom Closet Estimate System: pre-qualified homeowners from your area. Closet Ads System, 3 guarantees in writing, founder pricing from ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mo.',
+		'home_desc'   => lh_f( 'Custom Closet Estimate System: pre-qualified homeowners in your zone, one closet business per zone, 3 guarantees in writing. Founder rate {price}/mo.' ),
 		'blog_title'  => 'Blog: ideas to sell more closets | Luis Henao',
 		'blog_desc'   => 'What I learn running Meta Ads for custom closet companies in the US. No fluff, just numbers.',
 		'job'         => 'Meta Ads specialist for custom closet companies',
 		'service'     => 'Meta Ads lead generation for custom closet companies',
 		'service_desc' => 'Custom Closet Estimate System: Meta Ads for independent custom closet companies in the US, shown only to homeowners in the service area. Homeowners share area, budget, product and style before booking an estimate on the owner’s calendar.',
-		'offer'       => 'Closet Ads System (6 new ads a month, every dollar tracked to the booked estimate, adjustments every 7 to 10 days), pre-qualified homeowners, instant alerts by email (WhatsApp or SMS available at extra cost), a sales board, automatic scheduling with reminders by email, SMS or WhatsApp, follow-up on sent quotes and a monthly report. Bonuses: one-page landing, Google Maps profile optimization (one time) and the CRM included the first year. ' . lh_offer()['min_months'] . '-month minimum, then month to month with 30 days notice. Ad spend (minimum ' . lh_usd( lh_offer()['min_spend'] ) . '/mo) is paid by the client directly to Meta. Guarantees: ads live in 21 days or the first month back, 20 pre-qualified homeowners within 60 days of ads going live or the third month free (booked estimates are not guaranteed), and the ad account, ads and CRM belong to the client. Full terms on the Guarantee Terms page.',
+		'offer'       => lh_f( '{mechanism}: pre-qualified homeowners in your zone (a short form asks for product and budget first), automatic follow-up until the estimate is booked, an alert when a homeowner books, a board by stage, reminders on every quote, a calendar connected to Google Calendar, {ads} new ads a month (2 images, 1 carousel, 1 video), numbers reviewed every 7 to 10 days and a monthly report. Bonuses: one-page website, Google Maps profile tune-up (first {spots_total} businesses) and the CRM included the first year. {months}-month agreement that renews for {months} more, no month-to-month. Ad budget ({budget}/mo) is paid by the client directly to Meta; usage costs of the automation tools (like text messages) are paid directly to the platform. One closet business per zone ({zone} miles). Guarantees: ads live in {impl_days} days or the first month back; {guar_home} pre-qualified homeowners within {guar_days} days of ads going live, with the {budget} ad budget active, or the third month of service free; the ad account, creatives and contacts belong to the client. No sales or revenue are guaranteed. Full terms on the Guarantee Terms page.' ),
 		'og_image'    => 'og-en.jpg',
 	) : array(
 		'lang'        => 'es',
 		'locale'      => 'es_MX',
 		'home_title'  => 'Meta Ads para negocios de custom closets en USA | Luis Henao',
-		'home_desc'   => 'Sistema de Estimates para Custom Closets: homeowners prefiltrados de tu zona. Closet Ads System, 3 garantías por escrito, precio de fundador desde ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mes.',
+		'home_desc'   => lh_f( 'Sistema de Estimates para Custom Closets: homeowners prefiltrados de tu zona, un solo negocio de closets por zona, 3 garantías por escrito. Tarifa de fundador {price}/mes.' ),
 		'blog_title'  => 'Blog: ideas para vender más closets | Luis Henao',
 		'blog_desc'   => 'Lo que aprendo corriendo Meta Ads para negocios de custom closets en USA. Sin humo, con números.',
 		'job'         => 'Especialista en Meta Ads para negocios de custom closets',
 		'service'     => 'Generación de leads con Meta Ads para negocios de custom closets',
 		'service_desc' => 'Sistema de Estimates para Custom Closets: Meta Ads para negocios independientes de custom closets en USA, solo para homeowners de su zona. Los homeowners dicen zona, presupuesto, producto y estilo antes de agendar el estimate en el calendario del dueño.',
-		'offer'       => 'Closet Ads System (6 anuncios nuevos al mes, cada dólar medido hasta el estimate agendado, ajustes cada 7 a 10 días), homeowners prefiltrados, aviso inmediato por correo (WhatsApp o SMS disponibles con costo adicional), tablero de seguimiento, agenda automática con recordatorios por email, SMS o WhatsApp, seguimiento a presupuestos enviados y reporte mensual. Bonos: landing de una página, optimización del perfil de Google Maps (una vez) y el CRM incluido el primer año. Mínimo ' . lh_offer()['min_months'] . ' meses, después mes a mes con aviso de 30 días. La pauta (mínimo ' . lh_usd( lh_offer()['min_spend'] ) . '/mes) la paga el cliente directo a Meta. Garantías: anuncios al aire en 21 días o se devuelve el primer mes, 20 homeowners prefiltrados en los 60 días después de salir al aire o el tercer mes gratis (no se garantizan estimates agendados), y la cuenta, los anuncios y el CRM son del cliente. Condiciones completas en la página Condiciones de las garantías.',
+		'offer'       => lh_f( '{mechanism}: homeowners prefiltrados de tu zona (un formulario corto pregunta producto y presupuesto antes), seguimiento automático hasta agendar el estimate, aviso cuando un homeowner agenda, tablero por etapa, recordatorios en cada propuesta, agenda conectada a Google Calendar, {ads} anuncios nuevos al mes (2 imágenes, 1 carrusel, 1 video), revisión de números cada 7 a 10 días y reporte mensual. Bonos: página web de una sola página, ajuste del perfil de Google Maps (primeros {spots_total} negocios) y el CRM incluido el primer año. Acuerdo de {months} meses que se renueva por {months} más, sin mes a mes. La pauta ({budget}/mes) la paga el cliente directo a Meta; los costos de uso de las herramientas de automatización (como los mensajes de texto) se pagan directo a la plataforma. Un solo negocio de closets por zona ({zone} millas). Garantías: anuncios en vivo en {impl_days} días o se devuelve el primer mes; {guar_home} homeowners prefiltrados en {guar_days} días desde que salen los anuncios, con la pauta de {budget} activa, o el tercer mes de servicio gratis; la cuenta de anuncios, los creativos y los contactos son del cliente. No se garantizan ventas ni ingresos. Condiciones completas en la página Condiciones de las garantías.' ),
 		'og_image'    => 'og-es.jpg',
 	);
 }
@@ -199,7 +199,7 @@ function lh_faq_from_blocks( $blocks ) {
 			$html = render_block( $b );
 			if ( preg_match( '#<summary[^>]*>(.*?)</summary>(.*)</details>#s', $html, $m ) ) {
 				$q = trim( wp_strip_all_tags( $m[1] ) );
-				$a = trim( wp_strip_all_tags( $m[2] ) );
+				$a = trim( wp_strip_all_tags( preg_replace( '#<p class="lh-faq-go">.*?</p>#s', '', $m[2] ) ) );
 				if ( $q && $a ) {
 					$out[] = array( $q, $a );
 				}
@@ -386,10 +386,10 @@ function lh_llms_txt() {
 		'## Offer',
 		'',
 		'- ' . $en['offer'],
-		'- Price ladder (USD per month): ' . implode( ', ', array_map( fn( $t ) => 'clients ' . $t['from'] . ( null === $t['to'] ? ' and up ' : ' to ' . $t['to'] . ' ' ) . lh_usd( $t['price'] ), lh_offer()['tiers'] ) ) . '. Current price: ' . lh_usd( lh_pricing()['tier']['price'] ) . '. Each client keeps their price while the subscription stays active.',
+		'- Founder rate: ' . lh_usd( lh_pricing()['tier']['price'] ) . ' per month for the first ' . lh_offer()['spots_total'] . ' businesses (' . lh_pricing()['left'] . ' spots left). One price, no ladder. The rate stays the same while the subscription stays active.',
 		'- No guaranteed sales or revenue. Guarantees apply under the conditions described.',
 		'- Best fit: independent custom closet businesses in the US with finished projects, able to spend ' . lh_usd( lh_offer()['min_spend'] ) . '/mo or more on ads. Not for national franchises.',
-		'- One action: book a call on the calendar.',
+		'- One action: book a short call (short form, then pick a time).',
 		'',
 		'## English',
 		'',

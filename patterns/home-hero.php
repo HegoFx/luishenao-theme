@@ -66,6 +66,6 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"lh-marquee"} -->
-<p class="lh-marquee">Homeowners prefiltrados · Closet Ads System · 6 anuncios nuevos al mes · Solo custom closets · Florida · Texas · Arizona · Español e inglés</p>
+<p class="lh-marquee">Homeowners prefiltrados · Estimates Flow · 4 anuncios nuevos al mes · Solo custom closets · Florida · Texas · Arizona · Español e inglés</p>
 <!-- /wp:paragraph --></section>
 <!-- /wp:group -->

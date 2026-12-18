@@ -1,29 +1,28 @@
 <?php
 /**
- * Title: Home EN · Who I am
+ * Title: Home EN · Quién soy
  * Slug: luishenao/en-home-por-que
  * Categories: lh-home, lh-secciones
- * Description: Sticky portrait and list of differentiators (English).
+ * Description: Retrato, historia breve, cómo trabajo y párrafo Avión (copy v2). Instagram solo si hay URL en inc/offer.php.
  */
-
-$lh_o     = lh_offer();
+$lh_o = lh_offer();
 $lh_diffs = array(
-	array( 'I measure before I spend', 'Every dollar tracked from the ad to the booked estimate.' ),
+	array( 'I measure before I invest', 'Every dollar is tracked from the ad to the booked estimate.' ),
 	array( 'New ads every month', 'Different angles, formats and visuals.' ),
 	array( 'Direct contact', 'You talk to me, not an account manager.' ),
 	array( 'Bilingual', 'English and Spanish.' ),
 	array( 'Everything is yours', 'Ad account, creatives and CRM.' ),
 );
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"lh-sec lh-why"} -->
-<section class="wp-block-group alignfull lh-sec lh-why"><!-- wp:group {"className":"lh-wrap lh-why-grid"} -->
+<!-- wp:group {"tagName":"section","align":"full","anchor":"about","className":"lh-sec lh-why"} -->
+<section id="about" class="wp-block-group alignfull lh-sec lh-why"><!-- wp:group {"className":"lh-wrap lh-why-grid"} -->
 <div class="wp-block-group lh-wrap lh-why-grid"><!-- wp:image {"sizeSlug":"large","className":"lh-ph lh-r-img lh-why-img"} -->
-<figure class="wp-block-image size-large lh-ph lh-r-img lh-why-img"><img src="<?php echo lh_img( 'luis-retrato.webp' ); ?>" alt="Portrait of Luis Henao"/><figcaption class="wp-element-caption">Placeholder → real portrait of you, natural light [CONFIRM]</figcaption></figure>
+<figure class="wp-block-image size-large lh-ph lh-r-img lh-why-img"><img src="<?php echo lh_img( 'luis-retrato.webp' ); ?>" alt="Portrait of Luis Henao"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-label lh-r"} -->
-<p class="is-style-label lh-r">Based in Colombia · Working with US custom closet businesses</p>
+<p class="is-style-label lh-r">Based in Colombia · Focused on US custom closet businesses</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"lh-title lh-r-mask"} -->
@@ -31,19 +30,15 @@ $lh_diffs = array(
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"lh-r"} -->
-<p class="lh-r">I've worked in digital marketing since 2020: ads, SEO, analytics, content and websites, including a global project with a team at Zebra Technologies.</p>
+<p class="lh-r">I've worked in digital marketing since 2020, running ads from the start, plus SEO, analytics, content and websites, including a global project with a team at Zebra Technologies. For the last 2 years I've run Meta Ads mainly for an agency in Florida, bringing in leads, booked appointments and new clients every month. I also designed and managed 10+ web projects in the past year.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"lh-r"} -->
-<p class="lh-r">I chose custom closets because I saw a clear opportunity. Most ads in this niche look the same: the same photos, the same promos, the same "free consultation". When everyone says the same thing, homeowners pick on price or go with the biggest brand.</p>
+<p class="lh-r">That mix is why I do this differently. Most people stop at the click. I look at the whole path: the ad, the page, the message and the follow-up, because that's where leads get lost.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"lh-r"} -->
-<p class="lh-r">That is where an independent business has the edge. With more creative ads, a sharper strategy and every dollar measured, you can go head to head with the franchises and win homeowners in your own area.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"lh-r"} -->
-<p class="lh-r">That's why I take only a few businesses at a time and look at the whole path: the ad, the page, the message and the follow-up. And I talk to you in clear numbers.</p>
+<p class="lh-r">Now I focus on one niche: independent custom closet businesses in the US.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"className":"lh-diffs"} -->
@@ -64,9 +59,17 @@ $lh_diffs = array(
 <!-- /wp:group --><?php endforeach; ?></div>
 <!-- /wp:group -->
 
-<!-- wp:paragraph {"className":"lh-r lh-ig"} -->
-<p class="lh-r lh-ig"><?php echo $lh_o['instagram'] ? '<a href="' . esc_url( $lh_o['instagram'] ) . '" target="_blank" rel="noopener">Follow me on Instagram</a>' : lh_confirm( 'Instagram' ); ?></p>
-<!-- /wp:paragraph --></div>
+<!-- wp:paragraph {"className":"lh-r"} -->
+<p class="lh-r">I take a limited number of businesses at a time so each one gets real attention.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"lh-r"} -->
+<p class="lh-r">If you've been burned by an agency before, you're right to be careful. That's exactly why the guarantees exist and why the first step is a short call, not a commitment.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<?php if ( $lh_o['instagram'] ) : ?><p class="lh-r lh-ig"><a href="<?php echo esc_url( $lh_o['instagram'] ); ?>" target="_blank" rel="noopener">Follow me on Instagram</a></p><?php endif; ?>
+<!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

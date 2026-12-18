@@ -176,13 +176,13 @@ if ( $front_en ) {
 $items[] = array(
 	'type' => 'page', 'lang' => 'es', 'slug' => 'clientes-para-negocios-de-closets', 'pair' => 'landing', 'template' => 'page-landing',
 	'title' => 'Sistema de Estimates para Custom Closets',
-	'excerpt' => 'Homeowners prefiltrados de tu zona. Closet Ads Lab, 3 garantías por escrito y precio de fundador desde ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mes.',
+	'excerpt' => 'Homeowners prefiltrados de tu zona. Un solo negocio de closets por zona, 3 garantías por escrito y tarifa de fundador de ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mes.',
 	'content' => $compose( $landing, 'es' ),
 );
 $items[] = array(
 	'type' => 'page', 'lang' => 'en', 'slug' => 'custom-closet-leads', 'pair' => 'landing', 'template' => 'page-landing',
 	'title' => 'Custom Closet Estimate System',
-	'excerpt' => 'Pre-qualified homeowners from your area. Closet Ads Lab, 3 guarantees in writing and founder pricing from ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mo.',
+	'excerpt' => 'Pre-qualified homeowners from your area. One closet business per zone, 3 guarantees in writing and a founder rate of ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mo.',
 	'content' => $compose( $landing, 'en' ),
 );
 

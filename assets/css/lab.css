@@ -664,3 +664,15 @@ body.lh-lab { --mono: var(--wp--preset--font-family--display); }
 
 /* light mode: the accent words need more depth to read on white */
 html[data-theme="light"] body.lh-lab { --grad: linear-gradient(90deg, #1F3FD1 0%, #3361FF 50%, #5C45E0 100%); }
+
+/* Copy v2 (dic 2026): tres dolores, líneas de cierre, 5 videos, FAQ con enlace al formulario, bloque Franklin */
+.lh-lab .lh-pains.is-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lh-lab .lh-close, .lh-lab .lh-ask { font-weight: 600; color: var(--ink); max-width: 60ch; }
+.lh-lab .lh-dark .lh-close, .lh-lab .lh-dark .lh-ask { color: var(--on-dark); }
+.lh-lab .lh-seed { margin-top: 44px !important; }
+.lh-lab .lh-reels { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.lh-lab .lh-franklin { margin-top: 20px; }
+.lh-lab .lh-faq-go { margin-top: 14px !important; font-weight: 600; }
+.lh-lab .lh-faq-go a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1100px) { .lh-lab .lh-pains.is-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .lh-lab .lh-pains.is-3 { grid-template-columns: 1fr; } }
