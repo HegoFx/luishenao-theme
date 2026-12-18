@@ -36,7 +36,13 @@ function lh_offer() {
 
 		// Prueba breve: introducción y enlaces a los 5 videos de análisis de anuncios. Vacío = oculto. [CONFIRM]
 		'proof_intro'  => array( 'es' => '', 'en' => '' ),
-		'videos'       => array( '', '', '', '', '' ),
+		'videos'       => array(
+			'https://www.instagram.com/reel/DdrqYniKZeL/',
+			'https://www.instagram.com/reel/DfasYehK00z/',
+			'https://www.instagram.com/reel/DfR7nyvKkji/',
+			'https://www.instagram.com/reel/DevOOU2qM-0/',
+			'https://www.instagram.com/reel/DedQE4IqKgt/',
+		), // Videos Ad Rescue, en el orden en que los mandó Luis (18 dic 2026). Sin marca ni pie por video. [CONFIRM]
 
 		// Nota sobre el registro de SMS con las operadoras (FAQ 6). Vacío = no se muestra. [CONFIRM]
 		'sms_note'     => array( 'es' => '', 'en' => '' ),
