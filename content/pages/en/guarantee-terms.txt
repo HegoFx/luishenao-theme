@@ -3,43 +3,42 @@ title: Guarantee terms
 excerpt: What each of the 3 guarantees of the Custom Closet Estimate System covers, when the clocks start and what they do not include.
 pair: guarantee-terms
 ---
-Last updated: November 24, 2026. Under legal review [CONFIRM review by a US attorney].
+Last updated: December 18, 2026.
 
-We don't guarantee sales or revenue. These are the full terms of the 3 guarantees shown on the page.
+No sales or revenue are guaranteed. These are the terms of the 3 guarantees shown on the page, in plain language.
 
-## 1. Live in 21 days, or your first month back
+## 1. Ads live in 21 days, or your first month back
 
 - "Live" means ads that are active and approved by Meta.
-- The 21 days start when you've sent us your account access and business info.
-- If we miss it, we refund your first month and you're free from the 3-month minimum.
-- If Meta rejects something because of the type of business or your account history, the clock pauses while it gets resolved [CONFIRM].
-- You approve creatives within 3 business days [CONFIRM timeframe]. Waiting days don't count.
+- The 21 days start counting when you hand me your access and the information I need, including your business details so your text messages can be registered.
+- If I miss it, I refund your first month and you're free of the 3-month minimum. I refund only what you paid me.
+- If your launch is about to go out and I need a few more days, I'll ask you, and you decide.
+- "Full system working in about 21 days" is what I'm aiming for, not the guarantee. The guarantee is ads live in 21 days.
 
-## 2. 20 pre-qualified homeowners in 60 days, or month 3 is free
+## 2. 17 pre-qualified homeowners in 60 days, or your third month of service is free
 
-A pre-qualified homeowner is a person who:
+A pre-qualified homeowner is someone who:
 
 - Owns the home.
-- Is inside your service area.
-- Left a valid phone number and email.
-- Answered in the form their budget range, the type of project (walk-in, reach-in, garage, pantry or other) and when they want to do it.
+- Lives in your zone.
+- Filled out the full form, with the product and the budget to install it.
+- Has a valid phone and email: the phone receives the message and the email doesn't bounce.
 
-If you set a minimum budget at kickoff, only those who meet it count [CONFIRM default floor, if any].
+The minimum budget is set with you per product.
 
-These don't count: duplicates, fake or disconnected numbers, people outside your area, renters, and homeowners you didn't contact within 48 hours.
+- The 60 days start counting from the day your ads go live, with the $1,200 monthly ad budget active.
+- If fewer than 17 pre-qualified homeowners reach you in that time, your third month of service is free. The ad budget is not included in that month; that part is yours.
+- This counts homeowners delivered to you, not how Meta optimizes.
+- It doesn't include booked estimates, sales or revenue.
 
-- The 60 days start when your ads go live, not when you sign.
-- Requires at least $1,200/month in active ad spend with no pauses, and that you don't edit or turn off ads on your own.
-- If we miss it, your third month is free, applied as a credit on that invoice.
-- It doesn't include booked estimates, sales or revenue. We deliver the homeowner; booking the estimate is on you.
+## 3. Your account, your ads, your contacts
 
-## 3. Your ad account, your ads and your CRM are yours
+- Your ad account and your creatives are yours.
+- Your contacts can be exported.
+- The first year your CRM is included and you can keep using it even if you cancel.
+- You take your contacts, your ads, your creatives and the automation template.
+- After year one, you pay for the platform or arrange it with me.
 
-- Your ad account and every ad we made are yours. If you leave, you take them with you.
-- The CRM runs on our account during your first year and is included. If you leave earlier, you keep it until that year ends.
-- You can export your contacts anytime.
-- After the first year, if you want to keep the CRM, we coordinate and quote it separately [CONFIRM amount].
+## Agreement
 
-## Commitment
-
-3-month minimum. After that, it's month to month. Cancel with 30 days' notice.
+3 months to start: month 1 I build and launch, and months 2 and 3 we validate. After that it renews for 3 more months. No month-to-month.

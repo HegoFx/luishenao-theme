@@ -55,7 +55,7 @@ function lh_ui( $name ) {
 				$cards .= lh_ui_lead_card( $p );
 			}
 			return '<div class="lh-ui lh-ui-feed" aria-hidden="true" data-people="' . esc_attr( wp_json_encode( $people ) ) . '">'
-				. '<div class="lh-ui-glow"></div><div class="lh-ui-win">' . lh_ui_bar( 'Closet Ads System', $en ? 'Live' : 'En vivo' )
+				. '<div class="lh-ui-glow"></div><div class="lh-ui-win">' . lh_ui_bar( lh_offer()['mechanism'], $en ? 'Live' : 'En vivo' )
 				. '<div class="lh-feed-list">' . $cards . '</div>'
 				. '<div class="lh-feed-foot"><span>' . ( $en ? 'Pre-qualified this week' : 'Prefiltrados esta semana' ) . '</span><b class="lh-feed-count">3</b></div>'
 				. '</div>' . lh_ui_cap() . '</div>';
@@ -75,7 +75,7 @@ function lh_ui( $name ) {
 				. '<div class="lh-fn-out">' . ( $en ? 'Pre-qualified homeowners' : 'Homeowners prefiltrados' ) . '</div>'
 				. '</div></div>' . lh_ui_cap() . '</div>';
 
-		/* Closet Ads System scenes. */
+		/* Estimates Flow scenes. */
 		case 'scene-1':
 			$pins = '';
 			$spots = array( array( 46, 40, 1 ), array( 58, 55, 1 ), array( 40, 62, 1 ), array( 52, 33, 1 ), array( 63, 44, 1 ), array( 45, 50, 1 ),
@@ -122,7 +122,7 @@ function lh_ui( $name ) {
 				. '<ul class="lh-toggles">' . $list . '</ul></div>';
 
 		case 'stage':
-			return '<div class="lh-ui lh-ui-stage" aria-hidden="true" data-scene="1"><div class="lh-ui-win">' . lh_ui_bar( 'Closet Ads System', $en ? 'Step 1 of 3' : 'Paso 1 de 3' )
+			return '<div class="lh-ui lh-ui-stage" aria-hidden="true" data-scene="1"><div class="lh-ui-win">' . lh_ui_bar( lh_offer()['mechanism'], $en ? 'Step 1 of 3' : 'Paso 1 de 3' )
 				. '<div class="lh-scenes">' . lh_ui( 'scene-1' ) . lh_ui( 'scene-2' ) . lh_ui( 'scene-3' ) . '</div></div>' . lh_ui_cap() . '</div>';
 
 		/* Small loops for the deliverable cards. */
@@ -186,21 +186,22 @@ function lh_ui( $name ) {
 				$nodes .= sprintf( '<li class="%s" style="--i:%d"><span class="lh-fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">%s</svg></span><b>%s</b>%s</li>',
 					$k < 4 ? 'us' : 'you', $k, $ic[ $st[0] ], esc_html( $st[1] ), $st[2] ? '<small>' . esc_html( $st[2] ) . '</small>' : '' );
 			}
-			return '<div class="lh-ui lh-ui-flow" aria-hidden="true" style="--n:' . $n . '"><div class="lh-ui-glow"></div><div class="lh-ui-win">' . lh_ui_bar( 'Closet Ads System', $en ? 'Live' : 'En vivo' )
+			return '<div class="lh-ui lh-ui-flow" aria-hidden="true" style="--n:' . $n . '"><div class="lh-ui-glow"></div><div class="lh-ui-win">' . lh_ui_bar( lh_offer()['mechanism'], $en ? 'Live' : 'En vivo' )
 				. '<div class="lh-fl-body"><div class="lh-fl-groups"><span class="g-us">' . ( $en ? 'The system brings them' : 'El sistema te los trae' ) . '</span><span class="g-you">' . ( $en ? 'You close the sale' : 'Tú cierras la venta' ) . '</span></div>'
 				. '<div class="lh-fl-rail"><div class="lh-fl-track"><i class="lh-fl-fill"></i><i class="lh-fl-dot"></i></div><ol class="lh-fl-nodes">' . $nodes . '</ol></div></div></div>' . lh_ui_cap() . '</div>';
 
-		/* Guarantees: day 0 → ads live by day 21 → 20 pre-qualified homeowners within 60 days of going live. */
+		/* Guarantees: day 0 → ads live by day 21 → N pre-qualified homeowners within 60 days of going live (values from lh_offer()). */
 		case 'timeline':
+			$o = lh_offer();
 			$m = $en
-				? array( array( 'Day 0', 'You give access' ), array( 'Day 21', 'Ads live' ), array( '+60 days', '20 pre-qualified' ) )
-				: array( array( 'Día 0', 'Me das los accesos' ), array( 'Día 21', 'Anuncios al aire' ), array( '+60 días', '20 prefiltrados' ) );
+				? array( array( 'Day 0', 'You give access' ), array( 'Day ' . $o['impl_days'], 'Ads live' ), array( '+' . $o['guar_days'] . ' days', $o['homeowners'] . ' pre-qualified' ) )
+				: array( array( 'Día 0', 'Me das los accesos' ), array( 'Día ' . $o['impl_days'], 'Anuncios al aire' ), array( '+' . $o['guar_days'] . ' días', $o['homeowners'] . ' prefiltrados' ) );
 			$marks = '';
 			foreach ( $m as $k => $x ) {
 				$marks .= '<li class="m' . $k . '"><b>' . esc_html( $x[0] ) . '</b><span>' . esc_html( $x[1] ) . '</span></li>';
 			}
 			return '<div class="lh-ui lh-ui-timeline" aria-hidden="true"><div class="lh-tl-track"><i class="lh-tl-fill"></i></div><ol class="lh-tl-marks">' . $marks . '</ol>'
-				. '<div class="lh-tl-count"><b data-count="20">0</b><span>' . ( $en ? 'pre-qualified homeowners' : 'homeowners prefiltrados' ) . '</span></div></div>';
+				. '<div class="lh-tl-count"><b data-count="' . (int) $o['homeowners'] . '">0</b><span>' . ( $en ? 'pre-qualified homeowners' : 'homeowners prefiltrados' ) . '</span></div></div>';
 	}
 	return '';
 }

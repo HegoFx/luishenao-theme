@@ -1,30 +1,41 @@
 <?php
 /**
- * Title: Home EN · Closet Ads System (how it works)
+ * Title: Home EN · Causa raíz y mecanismo
  * Slug: luishenao/en-home-como
  * Categories: lh-home, lh-secciones
- * Description: Sticky intro on the left and steps that stack on scroll (English).
+ * Description: Por qué sigue pasando, qué cambia y el mecanismo Estimates Flow (copy v2).
  */
-
 $lh_steps = array(
-	array( '01', 'Your budget only reaches your area', 'Ads are shown only to homeowners in your service area. You do not pay for people you cannot serve.' ),
-	array( '02', 'Ads that do not look like everyone else’s', '6 new ads a month (image, carousel and video). While competitors repeat the same thing, yours stand out and stay fresh.' ),
-	array( '03', 'What brings homeowners stays, the rest gets cut', 'Every dollar tracked to the booked estimate. Adjustments every 7 to 10 days so your money moves to what works, and a monthly report with clear numbers.' ),
+	array( '01', 'Your budget reaches your zone', 'Ads show to homeowners in your zone, and a short form asks for product and budget before they reach you.' ),
+	array( '02', 'New ads every month', '{ads} new ads a month (2 images, 1 carousel, 1 video), with fresh angles. What doesn\'t work gets turned off.' ),
+	array( '03', 'Every dollar tracked to the estimate', 'I check the numbers every 7 to 10 days and send you a monthly report in plain language.' ),
 );
 ?>
 <!-- wp:group {"tagName":"section","align":"full","anchor":"how","className":"lh-sec lh-how"} -->
 <section id="how" class="wp-block-group alignfull lh-sec lh-how"><!-- wp:group {"className":"lh-wrap"} -->
 <div class="wp-block-group lh-wrap"><!-- wp:group {"className":"lh-how-intro"} -->
 <div class="wp-block-group lh-how-intro"><!-- wp:paragraph {"className":"is-style-label lh-r"} -->
-<p class="is-style-label lh-r">Closet Ads System</p>
+<p class="is-style-label lh-r"><?php echo lh_f( '{mechanism}' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"lh-title lh-r-mask"} -->
-<h2 class="wp-block-heading lh-title lh-r-mask">Every dollar works to bring you <em>homeowners ready to buy.</em></h2>
+<h2 class="wp-block-heading lh-title lh-r-mask">Why it keeps <em>happening.</em></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"lh-r"} -->
-<p class="lh-r">This is how the Closet Ads System works, whether you already run ads or are about to launch your first ones. Everything we do has one goal: your budget brings you homeowners who can actually buy.</p>
+<p class="lh-r">Generic ads talk to everybody. They don't filter. So you pay for curiosity and get homeowners who were never going to book.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"lh-r"} -->
+<p class="lh-r">What changes is who reaches you. Homeowners who live in your zone, tell you the product they want and their budget, and are ready to talk about an estimate.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"lh-r"} -->
+<p class="lh-r"><?php echo lh_f( 'I call it the {mechanism}: I measure every dollar until the estimate is booked, and I test new angles every month.' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"lh-r lh-close"} -->
+<p class="lh-r lh-close">That's the part most people skip, right?</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -53,7 +64,7 @@ $lh_steps = array(
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><?php echo esc_html( $s[2] ); ?></p>
+<p><?php echo esc_html( lh_f( $s[2] ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

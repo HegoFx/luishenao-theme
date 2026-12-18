@@ -28,15 +28,16 @@ Lee esto antes de investigar. Actualízalo cuando confirmes algo nuevo del servi
 - Páginas: Inicio (1) ↔ Home (10, portada /en/), Blog (2, /blog/) ↔ Blog (11, /en/articles/), Sobre mí (5) ↔ About (12). Polylang free no comparte slugs entre idiomas: por eso `/en/articles/`.
 - El tema traduce lo que Polylang free no puede en un tema de bloques (`functions.php`, `lh_is_en()`): en inglés usa `parts/header-en.html` y `footer-en.html`, los patterns `luishenao/en-*` en vez de `luishenao/*` y prueba primero las plantillas `templates/en-*.html`.
 - Al cambiar un texto del tema, cambia también su gemelo en inglés. Selector de idioma: shortcode `[lh_lang]` en la nav.
-- El inglés no es traducción literal: Colombia se presenta como ventaja. CTA único: "Agenda una llamada" #agendar / "Book a call" #book (sin "20 minutos", decisión de Luis 24 nov 2026), con "Cómo funciona" como botón secundario en el hero.
-- Pendiente: calendario de GHL real (`calendar` en `inc/offer.php`).
+- El inglés no es traducción literal: Colombia se presenta como ventaja. CTA único: "Agenda una llamada corta" #agendar / "Book a short call" #book (sin duración en números), sin botón secundario.
+- Pendiente: formulario y calendario de GHL reales (`form` y `calendar` en `inc/offer.php`).
 
-## Oferta (v7, refresh 2026-11)
-- Fuente: contexto v7 y registro v3 en la carpeta local "lead-gen-custom-closets" de Luis. Nombre: "Sistema de Estimates para Custom Closets", método "Closet Ads System".
-- `inc/offer.php`: `lh_offer()` es la única fuente de precio por cupos (tiers 499/699/799, `spots_taken`), mínimos, contacto, reels, línea legal y URL de condiciones. Vacío = se muestra `[CONFIRM]`. `lh_pricing()` calcula el precio vigente; lo usan patterns, `inc/seo.php` y llms.txt.
-- Lenguaje: "homeowners prefiltrados", nunca prometer estimates agendados ni ventas. Los 60 días cuentan desde que los anuncios salen al aire. Mínimo 3 meses, después mes a mes con aviso de 30 días.
-- Landing: una sola acción (agendar). WhatsApp, correo e Instagram solo en la página de gracias (`[lh_contacto]`).
-- Páginas de condiciones: `condiciones-garantias` ↔ `guarantee-terms` (texto legal pendiente de revisión de abogado [CONFIRM]).
+## Oferta (v9, copy v2 aprobado por Luis 2026-12-18)
+- Fuente: copy-landing_ES_v2 / EN_v2 (30 nov 2026) en la carpeta local "lead-gen-custom-closets/04-landing" de Luis, con el precio corregido: USD 699 al mes (registro de decisiones v16, 11 dic 2026), no 499. Mecanismo: "Estimates Flow" (nunca "Closet Ads System" ni "Closet Ads Lab"). Nombre de la oferta: "Sistema de Estimates para Custom Closets".
+- `inc/offer.php`: `lh_offer()` es la única fuente de precio (un solo precio de fundador, sin escalera), cupos (`spots_total` 5, `spots_taken` a mano), pauta USD 1,200, 17 homeowners en 60 días, 21 días, 20 millas, mínimo 3 meses (renueva por 3 más, sin mes a mes), 4 anuncios al mes. `lh_f()` reemplaza `{price}`, `{budget}`, `{guar_home}`, etc. en los textos de los patterns, `inc/seo.php` y llms.txt. Datos vacíos de contacto, videos, calendario o notas se OCULTAN; el formulario vacío muestra un aviso `[CONFIRM]`.
+- Un solo CTA: formulario "Agenda una llamada corta" / "Book a short call" en `#agendar` / `#book` (`cta-final`); todos los botones y la FAQ llevan ahí. `form` y `calendar` en offer.php son URLs de GHL; si solo hay `form`, el paso al calendario lo encadena GHL (redirección o mensaje del formulario) [CONFIRM cómo]. Sin WhatsApp en ninguna página.
+- Garantías v9 (anuncios en vivo en 21 días o primer mes de vuelta; 17 homeowners prefiltrados en 60 días con pauta USD 1,200 o tercer mes de servicio gratis; cuenta, anuncios y contactos del cliente). Las condiciones en lenguaje simple viven en `condiciones-garantias` ↔ `guarantee-terms`; sin revisión de abogado (decisión de Luis).
+- SMS y herramientas de agenda/seguimiento los paga el cliente directo a GHL. Lenguaje: "homeowners prefiltrados", nunca prometer estimates agendados ni ventas.
+- Pendientes [CONFIRM] de Luis: cómo factura GHL esas herramientas, qué permite exportar la plataforma, aviso de seguimiento automático, tiempo real del registro de SMS (`sms_note`), que "Estimates Flow" no lo use otra empresa, enlaces de los 5 videos y `proof_intro`, correo de contacto, URL del formulario y del calendario, texto de consentimiento, Instagram.
 - Dominio: closetleadgen.com (comprado en Hostinger el 25 nov 2026).
 
 ## Tracking (`docs/tracking.md`)

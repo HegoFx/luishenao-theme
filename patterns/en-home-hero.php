@@ -66,6 +66,6 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"lh-marquee"} -->
-<p class="lh-marquee">Pre-qualified homeowners · Closet Ads System · 6 new ads a month · Custom closets only · Florida · Texas · Arizona · English and Spanish</p>
+<p class="lh-marquee">Pre-qualified homeowners · Estimates Flow · 4 new ads a month · Custom closets only · Florida · Texas · Arizona · English and Spanish</p>
 <!-- /wp:paragraph --></section>
 <!-- /wp:group -->

@@ -1,23 +1,21 @@
 ---
-title: Listo, quedó agendada
-excerpt: Tu llamada quedó en mi calendario. Qué pasa ahora y qué tener a mano para que rinda.
+title: Quedó agendado
+excerpt: Tu llamada corta quedó en mi calendario. Qué pasa ahora y qué tener a mano para que rinda.
 pair: thanks
 ---
-Tu llamada quedó en mi calendario. Te llega la confirmación y los recordatorios por correo. No tienes que hacer nada más por ahora.
+Nos vemos en la llamada. Si te surge algo, te escribo al correo que me diste. Te llega la confirmación y los recordatorios por correo, y no tienes que hacer nada más por ahora.
+
+[lh_contacto]
 
 ## Qué pasa ahora
 
 1. Antes de la llamada reviso tu negocio: tu zona, tus reseñas y el tipo de closets que haces.
 2. En la llamada hablamos de tu zona, tus proyectos y cuánto inviertes hoy en anuncios.
-3. Si encaja, te explico cómo arrancaría el Closet Ads System en tu negocio. Si no encaja, te lo digo.
+3. Si encaja, te explico cómo arrancaría el Estimates Flow en tu negocio. Si no encaja, te lo digo.
 
 ## Para que la llamada rinda
 
 Ten a mano tres datos: en qué ciudades o zip codes quieres más estimates, cuánto inviertes hoy en anuncios y fotos de tus mejores trabajos terminados.
-
-## Si necesitas escribirme antes
-
-[lh_contacto]
 
 ## Mientras tanto
 
