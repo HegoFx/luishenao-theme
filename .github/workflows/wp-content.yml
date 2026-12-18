@@ -6,6 +6,10 @@ name: Publicar contenido (staging)
 
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'true = sobrescribe también las páginas editadas en WordPress (queda respaldo)'
+        default: 'false'
   workflow_run:
     workflows: ['Deploy a Hostinger']
     types: [completed]
@@ -43,10 +47,11 @@ jobs:
       - name: Publicar
         env:
           THEME_PATH: ${{ secrets.THEME_PATH }}
+          LH_FORCE: ${{ inputs.force }}
         run: |
           ssh -p "${{ secrets.SSH_PORT }}" -i ~/.ssh/id_ed25519 \
             "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" \
-            "THEME_PATH='$THEME_PATH' bash -s" <<'EOF'
+            "THEME_PATH='$THEME_PATH' LH_FORCE='$LH_FORCE' bash -s" <<'EOF'
           set -e
           WP_ROOT="$(cd "$THEME_PATH/../../.." && pwd)"
           case "$WP_ROOT" in *hostingersite.com/public_html) ;; *) echo "No es el staging: $WP_ROOT"; exit 1 ;; esac
