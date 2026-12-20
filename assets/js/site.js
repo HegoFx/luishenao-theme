@@ -78,3 +78,31 @@
 
 	addEventListener('load', () => ScrollTrigger.refresh());
 })();
+
+/* Carrusel de videos: flechas, puntos y el slide centrado; el deslizamiento en móvil es el scroll nativo. */
+document.querySelectorAll('.lh-car').forEach(car => {
+	const track = car.querySelector('.lh-car-track'), slides = [...track.children];
+	const dots = [...car.querySelectorAll('.lh-car-dots button')], arrows = [...car.querySelectorAll('.lh-car-arrow')];
+	let on = 0;
+	const offset = i => slides[i].offsetLeft - slides[0].offsetLeft;
+	const mark = i => {
+		on = i;
+		slides.forEach((s, k) => s.classList.toggle('is-on', k === i));
+		dots.forEach((d, k) => d.setAttribute('aria-current', k === i));
+		arrows[0].disabled = i === 0;
+		arrows[1].disabled = i === slides.length - 1;
+	};
+	const go = (i, behavior = 'smooth') => track.scrollTo({ left: offset(Math.max(0, Math.min(slides.length - 1, i))), behavior });
+	track.addEventListener('scroll', () => {
+		let best = 0;
+		slides.forEach((s, k) => { if (Math.abs(offset(k) - track.scrollLeft) < Math.abs(offset(best) - track.scrollLeft)) best = k; });
+		if (best !== on) mark(best);
+	}, { passive: true });
+	arrows.forEach(a => a.addEventListener('click', () => go(on + Number(a.dataset.dir))));
+	dots.forEach((d, k) => d.addEventListener('click', () => go(k)));
+	slides.forEach((s, k) => s.querySelector('.lh-car-pick').addEventListener('click', () => go(k)));
+	/* arranca en el segundo video para que se vean vecinos a ambos lados */
+	const start = slides.length > 2 ? 1 : 0;
+	mark(start);
+	go(start, 'instant');
+});

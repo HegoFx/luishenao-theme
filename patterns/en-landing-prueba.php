@@ -20,7 +20,7 @@ $lh_intro = $lh_o['proof_intro']['en'];
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<?php if ( $lh_vids ) : ?><div class="lh-reels"><?php foreach ( $lh_vids as $i => $url ) : ?><figure class="lh-reel lh-r-card"><iframe src="<?php echo esc_url( trailingslashit( strtok( $url, '?' ) ) . 'embed' ); ?>" title="Ad breakdown <?php echo (int) $i + 1; ?>" loading="lazy" allowfullscreen></iframe></figure><?php endforeach; ?></div><?php endif; ?>
+<?php if ( $lh_vids ) : ?><div class="lh-car" role="region" aria-label="Ad breakdown"><div class="lh-car-track"><?php foreach ( $lh_vids as $i => $url ) : ?><figure class="lh-car-slide"><iframe src="<?php echo esc_url( trailingslashit( strtok( $url, '?' ) ) . 'embed' ); ?>" title="Ad breakdown <?php echo (int) $i + 1; ?>" loading="lazy" scrolling="no" allowfullscreen></iframe><button type="button" class="lh-car-pick" tabindex="-1" aria-label="Show video <?php echo (int) $i + 1; ?>"></button></figure><?php endforeach; ?></div><div class="lh-car-nav"><button type="button" class="lh-car-arrow" data-dir="-1" aria-label="Previous video">&#8592;</button><div class="lh-car-dots"><?php foreach ( $lh_vids as $i => $url ) : ?><button type="button" aria-label="Go to video <?php echo (int) $i + 1; ?>"></button><?php endforeach; ?></div><button type="button" class="lh-car-arrow" data-dir="1" aria-label="Next video">&#8594;</button></div></div><?php endif; ?>
 <!-- /wp:html --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
