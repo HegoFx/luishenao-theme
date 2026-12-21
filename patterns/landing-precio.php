@@ -28,17 +28,18 @@ $lh_p = lh_pricing();
 <p class="is-style-label">Tarifa de fundador · por mes</p>
 <!-- /wp:paragraph -->
 
+<!-- wp:paragraph {"className":"lh-was"} -->
+<p class="lh-was"><s><?php echo esc_html( lh_usd( lh_offer()['regular_price'] ) ); ?></s> <span>Valor regular</span></p>
+<!-- /wp:paragraph -->
+
 <!-- wp:paragraph {"className":"lh-amt"} -->
 <p class="lh-amt"><?php echo esc_html( lh_usd( $lh_p['tier']['price'] ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><?php echo lh_f( 'Tarifa de fundador para los primeros {spots_total} negocios.' ); ?></p>
+<p><?php echo lh_f( 'Tarifa de fundador solo para los primeros {spots_total} negocios. Después, el valor regular es {regular} al mes.' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:html -->
-<div class="lh-spots"><p><strong><?php echo esc_html( lh_f( 'Quedan {spots_left} de {spots_total} cupos de fundador' ) ); ?></strong></p><div class="lh-spots-bar" aria-hidden="true"><?php for ( $i = 0; $i < $lh_p['size']; $i++ ) : ?><span<?php echo $i < $lh_p['size'] - $lh_p['left'] ? ' class="is-taken"' : ''; ?>></span><?php endfor; ?></div></div>
-<!-- /wp:html -->
 
 <!-- wp:paragraph {"className":"lh-tip"} -->
 <p class="lh-tip">Tu tarifa se mantiene igual mientras estés activo.</p>

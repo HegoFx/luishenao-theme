@@ -13,6 +13,8 @@ function lh_offer() {
 		'mechanism'    => 'Estimates Flow',
 		// Precio de fundador al mes. Registro de decisiones v16 (11 dic 2026): USD 699.
 		'price'        => 699,
+		// Valor regular (solo como contraste, NO es una escalera). Decisión de Luis, 21 dic 2026: USD 999.
+		'regular_price' => 999,
 		'spots_total'  => 5,
 		// Clientes activos HOY. Se edita a mano. Nunca un contador falso.
 		'spots_taken'  => 0,
@@ -80,6 +82,7 @@ function lh_vars() {
 	$p = lh_pricing();
 	return array(
 		'{price}'       => lh_usd( $o['price'] ),
+		'{regular}'     => lh_usd( $o['regular_price'] ),
 		'{budget}'      => lh_usd( $o['min_spend'] ),
 		'{guar_home}'   => (string) $o['homeowners'],
 		'{guar_days}'   => (string) $o['guar_days'],

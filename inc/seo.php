@@ -386,7 +386,7 @@ function lh_llms_txt() {
 		'## Offer',
 		'',
 		'- ' . $en['offer'],
-		'- Founder rate: ' . lh_usd( lh_pricing()['tier']['price'] ) . ' per month for the first ' . lh_offer()['spots_total'] . ' businesses (' . lh_pricing()['left'] . ' spots left). One price, no ladder. The rate stays the same while the subscription stays active.',
+		'- Founder rate: ' . lh_usd( lh_pricing()['tier']['price'] ) . ' a month for the first ' . lh_offer()['spots_total'] . ' businesses only (regular value ' . lh_usd( lh_offer()['regular_price'] ) . ' a month). No end date, no ladder. The rate stays the same while the subscription stays active.',
 		'- No guaranteed sales or revenue. Guarantees apply under the conditions described.',
 		'- Best fit: independent custom closet businesses in the US with finished projects, able to spend ' . lh_usd( lh_offer()['min_spend'] ) . '/mo or more on ads. Not for national franchises.',
 		'- One action: book a short call (short form, then pick a time).',
