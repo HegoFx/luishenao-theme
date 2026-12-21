@@ -670,9 +670,29 @@ html[data-theme="light"] body.lh-lab { --grad: linear-gradient(90deg, #1F3FD1 0%
 .lh-lab .lh-close, .lh-lab .lh-ask { font-weight: 600; color: var(--ink); max-width: 60ch; }
 .lh-lab .lh-dark .lh-close, .lh-lab .lh-dark .lh-ask { color: var(--on-dark); }
 .lh-lab .lh-seed { margin-top: 44px !important; }
-.lh-lab .lh-reels { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
 .lh-lab .lh-franklin { margin-top: 20px; }
 .lh-lab .lh-faq-go { margin-top: 14px !important; font-weight: 600; }
 .lh-lab .lh-faq-go a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 1100px) { .lh-lab .lh-pains.is-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .lh-lab .lh-pains.is-3 { grid-template-columns: 1fr; } }
+
+/* Carrusel de videos: un reel grande al centro y los vecinos asomados. El embed de Instagram se recorta
+   (cabecera y pie fuera, barras laterales del 9:16 fuera) para que no haya scrolls ni franjas blancas. */
+.lh-lab .lh-hero-c .lh-seed { margin-left: auto !important; margin-right: auto !important; text-align: center; }
+.lh-car { --card: clamp(240px, 72vw, 340px); margin-top: 44px; }
+.lh-car-track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: calc(50% - var(--card) / 2); scrollbar-width: none; overscroll-behavior-x: contain; }
+.lh-car-track::-webkit-scrollbar { display: none; }
+.lh-car-slide { position: relative; flex: 0 0 var(--card); aspect-ratio: 9 / 16; margin: 0; overflow: hidden; border-radius: var(--r); background: #000; scroll-snap-align: center; opacity: .4; transform: scale(.92); transition: opacity .35s, transform .35s; }
+.lh-car-slide.is-on { opacity: 1; transform: none; }
+/* Instagram: cabecera de 54px y video 4:5 con el 9:16 centrado (ancho útil = 1.25 * 9 / 16 = 0.703) */
+.lh-car-slide iframe { position: absolute; border: 0; top: -54px; left: -21.11%; width: 142.22%; height: calc(100% + 260px); max-width: none; }
+.lh-car-pick { position: absolute; inset: 0; width: 100%; background: transparent; border: 0; cursor: pointer; }
+.lh-car-slide.is-on .lh-car-pick { display: none; }
+.lh-car-nav { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 26px; }
+.lh-car-arrow { width: 46px; height: 46px; border-radius: 50%; border: 1px solid currentColor; background: transparent; color: inherit; font-size: 18px; line-height: 1; cursor: pointer; }
+.lh-car-arrow:disabled { opacity: .3; cursor: default; }
+.lh-car-dots { display: flex; }
+.lh-car-dots button { width: 24px; height: 24px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; display: grid; place-items: center; }
+.lh-car-dots button::before { content: ''; width: 8px; height: 8px; border-radius: 99px; background: currentColor; opacity: .35; transition: width .25s, opacity .25s; }
+.lh-car-dots button[aria-current="true"]::before { width: 22px; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .lh-car-slide, .lh-car-dots button::before { transition: none; } }
