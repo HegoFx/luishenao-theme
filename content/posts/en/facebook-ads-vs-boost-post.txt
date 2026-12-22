@@ -3,7 +3,7 @@ title: "Facebook Ads vs Boost Post: Why Boosting Wastes a Closet Company's Budge
 seo_title: Facebook Ads vs Boost Post: What Closet Companies Need
 excerpt: Facebook ads vs boost post: why boosting gets likes, not closet jobs, and how to switch to a lead campaign that books estimates.
 category: Meta Ads
-image: bts-grabando.webp
+image: facebook-ads-vs-boost-post.webp
 ---
 **Short answer:** Boosting a post optimizes for likes, comments and views from a broad audience. A Facebook ad campaign built in Ads Manager with the Leads objective optimizes for people who fill out your form, lets you ask qualifying questions and shows you what each booked estimate costs. If you want customers, not engagement, skip the Boost button.
 
