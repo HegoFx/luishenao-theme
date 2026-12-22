@@ -43,6 +43,8 @@ En parte. La aplicación para profesionales y la mayoría de lo que ve el client
 
 Funcionan parecido: los dos venden solicitudes de clientes y casi siempre las comparten con varios profesionales. Angi suele tener más volumen en algunas zonas y Thumbtack te da más control con el presupuesto semanal. Si quieres probar uno, prueba uno a la vez y mide cuánto te cuesta cada closet vendido, no cada lead. Te lo explico a fondo en [Angi Leads en español](/angi-leads-en-espanol/).
 
+![Thumbtack y Angi: parecidos, ambos comparten solicitudes](thumbtack-en-espanol-diagram.webp)
+
 ## La alternativa: clientes que son solo tuyos
 
 Si ya tienes un negocio funcionando, reseñas y fotos de tus trabajos, te conviene tener tu propia fuente de clientes. Con anuncios en Facebook e Instagram para home owners de tu zona pasan tres cosas:

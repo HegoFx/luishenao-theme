@@ -28,6 +28,8 @@ The result is a beautiful post with a lot of likes from people who will never pa
 | Retargeting video viewers | Limited | Yes |
 | Cost per booked estimate | Hard to know | Measured |
 
+![Boost post optimizes for likes, an Ads Manager campaign for leads](facebook-ads-vs-boost-post-diagram.webp)
+
 ## When boosting is fine
 
 Boosting isn't evil, it's just a different tool. It makes sense when:

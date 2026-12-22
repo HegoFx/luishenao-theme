@@ -18,6 +18,8 @@ image: reunion-dueno.webp
 
 La mayoría de los dueños de negocio pagan por la primera fila y esperan resultados de la última. Ahí se pierde el dinero.
 
+![De lead a cliente: las cuatro etapas](que-es-un-lead-diagram.webp)
+
 ## Los tipos de lead que vas a encontrar
 
 - **Lead compartido:** el mismo cliente se le vende a varios contratistas. Es lo que pasa en Angi o Thumbtack. Es más barato por unidad, pero compites por precio.

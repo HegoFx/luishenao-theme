@@ -26,6 +26,8 @@ image: bts-grabando.webp
 7. **Conecta el formulario a tu celular** para recibir cada cliente por WhatsApp o mensaje de texto en el momento.
 8. **Responde en menos de 5 minutos.** Quien contesta primero normalmente gana la visita.
 
+![Pasos para crear un anuncio que trae clientes de closets](como-hacer-publicidad-en-facebook-diagram.webp)
+
 ## ¿Cuánto cuesta la publicidad en Facebook?
 
 Tú decides el presupuesto. Facebook no te cobra una tarifa fija: te cobra según el presupuesto diario o total que pongas. Lo que cambia según tu zona y tus anuncios es cuántos clientes consigues con ese dinero.

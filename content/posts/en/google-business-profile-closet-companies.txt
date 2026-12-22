@@ -10,6 +10,8 @@ image: homeowners-closet.webp
 
 When a homeowner searches "custom closets near me," the map results usually appear before the website links. If your profile is thin, they never see you.
 
+![Five steps to a Google Business Profile that brings calls](google-business-profile-closet-companies-diagram.webp)
+
 ## Step 1: Set up the basics correctly
 
 - **Business name:** your real name, exactly as it appears on your truck, invoices and website. Don't add keywords.

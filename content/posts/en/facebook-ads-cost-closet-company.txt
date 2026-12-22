@@ -33,6 +33,8 @@ If your spend was $1,500, that is about $44 per lead, $150 per booked estimate a
 
 Your close rate and show-up rate are the biggest unknowns. If you don't know them, use your last 20 estimates to calculate them.
 
+![Example funnel from $1,500 of ad spend to 3 signed jobs](facebook-ads-cost-closet-company-diagram.webp)
+
 ## How much should you spend per month?
 
 Three rules:

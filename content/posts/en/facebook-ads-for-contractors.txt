@@ -9,6 +9,8 @@ image: homeowners-closet.webp
 
 This playbook is written for custom closet companies, but it applies to most home renovation contractors who sell projects from $3,000 up.
 
+![The six parts of a Facebook ad that books estimates](facebook-ads-for-contractors-diagram.webp)
+
 ## 1. Targeting: smaller is usually better
 
 - **Location first.** Use the zip codes or radius you actually serve. A lead 50 miles away is not a lead.

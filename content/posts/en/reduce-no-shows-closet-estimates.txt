@@ -49,6 +49,8 @@ Keep each message short. A reminder that asks for a one-word reply, like "Reply 
 
 !cta
 
+![Reminder sequence that reduces no-shows](reduce-no-shows-closet-estimates-diagram.webp)
+
 ## 6. Make rescheduling easy
 
 Most people who cancel late do so because it feels awkward. Give them an easy link or reply option and a friendly tone: "If something came up, just let me know and we'll find a better time."

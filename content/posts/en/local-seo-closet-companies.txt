@@ -20,6 +20,8 @@ Ads and SEO solve different problems. Ads bring leads this month. SEO builds a b
 | Business details everywhere | Tells Google you are real and consistent | Months |
 | Links from local sites | Authority | Months |
 
+![The pieces of local SEO for a closet company](local-seo-closet-companies-diagram.webp)
+
 ## 1. Start with your Google profile
 
 It is the fastest local win. Follow the steps in [Google Business Profile for Closet Companies](/en/google-business-profile-closet-companies/).

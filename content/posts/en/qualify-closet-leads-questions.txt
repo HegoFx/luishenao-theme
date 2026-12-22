@@ -55,6 +55,8 @@ Give each lead a label:
 
 Book A leads first. Nurture B leads with follow-up. Politely decline or redirect C leads.
 
+![Scoring closet leads A, B or C](qualify-closet-leads-questions-diagram.webp)
+
 ## Common mistakes
 
 - Skipping the call and driving to every estimate.

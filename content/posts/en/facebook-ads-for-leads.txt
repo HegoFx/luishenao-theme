@@ -21,6 +21,8 @@ Meta gives you three main ways to collect leads. Each one trades volume for qual
 
 For most independent closet companies, an instant form set to higher intent is the best starting point. In the form settings, Meta lets you choose between more volume and higher intent; the higher intent option adds a review step so the homeowner confirms their info before sending. Fewer leads, better ones.
 
+![From ad to booked estimate with a filtered lead form](facebook-ads-for-leads-diagram.webp)
+
 ## The questions that filter tire kickers
 
 Every question you add costs you some volume and buys you quality. For custom closets, these three pay for themselves:

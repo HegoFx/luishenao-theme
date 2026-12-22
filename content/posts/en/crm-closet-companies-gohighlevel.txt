@@ -28,6 +28,8 @@ A CRM (customer relationship manager) is a database of homeowners with a history
 
 Everything else is optional until these four work.
 
+![A closet lead pipeline from new lead to signed or lost](crm-closet-companies-gohighlevel-diagram.webp)
+
 ## Options compared
 
 | Option | Good for | Watch out for |

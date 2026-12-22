@@ -31,6 +31,8 @@ Your goal is to make replying easy, not to push.
 
 Adjust the pace to their timeline. If they said they want to start in three months, follow up at a gentler rhythm.
 
+![Follow-up timeline after a closet estimate](follow-up-closet-estimate-diagram.webp)
+
 ## Scripts you can adapt
 
 **Same day text**

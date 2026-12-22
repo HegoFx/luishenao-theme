@@ -99,6 +99,7 @@ function lh_sync_find( $type, $slug, $lang ) {
 
 /** Create or update one item; returns its ID (0 when skipped). */
 function lh_sync_upsert( array $it, $existing_id, $backup_dir, array &$report ) {
+	$it['content'] = str_replace( '{{theme}}', untrailingslashit( get_template_directory_uri() ), $it['content'] );
 	$hash = md5( $it['content'] );
 	$data = array(
 		'post_type'    => $it['type'],
