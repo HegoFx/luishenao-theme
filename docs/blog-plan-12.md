@@ -10,7 +10,7 @@ Datos de Ubersuggest, EE. UU., 22 dic 2026. Las keywords con "closet" tienen vol
 | how-to-choose-marketing-agency-closet-company | contractor marketing agency | 590 | 16 |
 | facebook-ads-cost-closet-company | facebook ads cost per lead | 30 | 33 |
 
-## Mes 2 (propuesto)
+## Mes 2 (redactado en el PR 31, aprobado por Luis 22 dic)
 | Tema | Keyword | Vol/mes | SD | Qué rankea hoy y ángulo |
 |---|---|---|---|---|
 | Google Business Profile para closets | google business profile for contractors | 480 | 14 | Grupo de Facebook, blogs DA 7 a 29. Checklist específico de closets: fotos de instalaciones, servicios, preguntas, reseñas |
@@ -18,7 +18,7 @@ Datos de Ubersuggest, EE. UU., 22 dic 2026. Las keywords con "closet" tienen vol
 | CRM para closets (GoHighLevel y alternativas) | crm for contractors | 590 | 36 | Método (DA 39), Reddit, SaaS pequeños. Qué necesita un closet: respuesta automática, pipeline, recordatorios. Divulgar que Luis usa GHL |
 | Cómo dar seguimiento a un estimate de closet (guiones) | how to follow up on an estimate | 10 | 14 | Poco volumen, dolor real. Guiones de SMS y llamada |
 
-## Mes 3 (propuesto)
+## Mes 3 (redactado en el PR 31, aprobado por Luis 22 dic)
 | Tema | Keyword | Vol/mes | SD | Qué rankea hoy y ángulo |
 |---|---|---|---|---|
 | Preguntas para calificar leads de closets | how to qualify leads, lead qualification questions | 50 / 30 | 39 / 21 | Contenido B2B genérico. Preguntas de formulario y de llamada para closets |

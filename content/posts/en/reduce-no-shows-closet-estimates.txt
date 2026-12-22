@@ -1,0 +1,81 @@
+---
+title: "How to Reduce No-Shows for In-Home Closet Estimates"
+seo_title: Reduce No-Shows for In-Home Closet Estimates
+excerpt: How to reduce no-shows for in-home closet estimates: confirmation texts, reminders, expectations and scheduling habits that protect your time.
+category: Lead follow-up
+image: whatsapp-manos.webp
+---
+**Short answer:** To reduce no-shows for in-home closet estimates, confirm the appointment right after booking, send reminders the day before and the morning of, tell the homeowner who needs to be there and what you will do, and make it easy to reschedule. Qualify leads before booking and keep the gap between booking and visit short. You won't get to zero, but you can cut wasted trips substantially.
+
+A no-show costs you drive time, a blocked slot and lost momentum. If you pay for ads, it also wastes the lead you already paid for.
+
+## Why homeowners don't show
+
+- The appointment was booked days or weeks ago and they forgot.
+- They don't know what to expect from the visit.
+- They had a conflict and didn't want to call.
+- They were never serious, just curious about a price.
+- One spouse wasn't aware of the appointment.
+
+Each reason has a fix.
+
+## 1. Qualify before you book
+
+Many no-shows are low-intent leads. Ask about budget, timeline and who decides before you book. See [How to Qualify Closet Leads](/en/qualify-closet-leads-questions/).
+
+## 2. Book fast, and not too far out
+
+The longer the gap between booking and visit, the more likely they forget or lose interest. Try to offer slots within a few days when you can.
+
+## 3. Confirm immediately
+
+Right after booking, send a text and email with the date, time, address and your name. Add a photo of you or your team so the visit feels personal.
+
+## 4. Set expectations
+
+Tell them how long the visit takes, what you will measure and discuss, and who needs to be present. For example: "The visit takes about an hour. We'll measure, talk about your goals and show design options. If your partner helps decide, please have them there."
+
+## 5. Send reminders
+
+| When | Message |
+|---|---|
+| Right after booking | Confirmation with details |
+| 1 day before | Reminder with a one-tap way to confirm or reschedule |
+| Morning of | Short reminder with your name and arrival window |
+| On the way | A quick "heading your way" text |
+
+Keep each message short. A reminder that asks for a one-word reply, like "Reply C to confirm," makes silent no-shows visible so you can act before you drive.
+
+!cta
+
+## 6. Make rescheduling easy
+
+Most people who cancel late do so because it feels awkward. Give them an easy link or reply option and a friendly tone: "If something came up, just let me know and we'll find a better time."
+
+## 7. Consider a commitment step
+
+Some companies ask for a small commitment, such as a deposit applied to the project, or a design fee. This can reduce no-shows but may also reduce bookings. Test carefully and check what fits your market. [CONFIRM]
+
+## 8. Track your show rate
+
+Record booked, held, cancelled, no-show and signed for each month. See what changes after you add reminders. A CRM can automate the messages and the tracking. See [CRM for Closet Companies](/en/crm-closet-companies-gohighlevel/).
+
+## What to do after a no-show
+
+- Wait a reasonable time at the door, then send a polite message.
+- Offer to reschedule once. A second no-show is a signal to deprioritize.
+- Note the reason, if they give one.
+
+## Frequently asked questions
+
+?? What is a normal no-show rate for home estimates?
+It varies by lead source and process, so measure your own. Paid leads usually have a higher no-show rate than referrals. [CONFIRM no benchmark number without a source.]
+
+?? Should I charge for the in-home estimate?
+It can filter out casual leads, but it may reduce bookings. Test with a small group and compare show and close rates.
+
+?? Do reminder texts really help?
+Reminders give people an easy way to confirm or reschedule, and they usually reduce silent no-shows. Track your show rate before and after.
+
+?? How do I protect my time with leads from ads?
+Qualify them with form questions, call before you book and confirm the day before. See [Speed to Lead for Closet Companies](/en/speed-to-lead-closet-companies/).
