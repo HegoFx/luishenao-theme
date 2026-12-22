@@ -3,6 +3,7 @@ title: "Google Business Profile for Closet Companies: A Checklist That Brings Ca
 seo_title: Google Business Profile for Closet Companies Checklist
 excerpt: Google Business Profile for closet companies: the setup, photos, services, reviews and weekly habits that help homeowners find and call you.
 category: Local visibility
+publish_date: 2027-02-02
 image: homeowners-closet.webp
 ---
 **Short answer:** A Google Business Profile is the free listing that shows your closet company on Google Search and Maps. To get more calls from it, choose the right categories, list every service, add photos of your own installs every month, ask every happy client for a review and answer every review and question. Do these five things consistently and the profile becomes one of your cheapest lead sources.
@@ -75,7 +76,7 @@ Yes, creating and managing a profile is free. You pay only if you also run Googl
 It depends on competition, reviews and how complete your profile is. Expect improvements over weeks and months, not days.
 
 ?? Can I have a Business Profile without a storefront?
-Generally yes, if you serve customers at their location, by setting a service area and hiding your address. Check Google's current rules for service-area businesses. [CONFIRM against Google's current guidelines before publishing.]
+Yes, if you visit customers at their location instead of serving them at your address. Google lets service-area businesses hide the address and show a service area instead. Keep the address visible if customers visit you, and read [Google's service area guidelines](https://support.google.com/business/answer/9157481) before you set it up.
 
 ?? How many reviews do I need?
 There is no magic number. Aim for steady new reviews every month and a rating that is competitive with the closet companies in your area.

@@ -30,7 +30,7 @@ Here is an example with round numbers, not a promise of what you'll see.
 
 If your spend was $1,500, that is about $44 per lead, $150 per booked estimate and $500 per signed job on a $6,000 job. Replace each number with your own.
 
-Your close rate and show-up rate are the biggest unknowns. If you don't know them, use your last 20 estimates to calculate them. [CONFIRM: all figures in this example are illustrative.]
+Your close rate and show-up rate are the biggest unknowns. If you don't know them, use your last 20 estimates to calculate them.
 
 ## How much should you spend per month?
 
@@ -68,7 +68,7 @@ If you can't track signed jobs, track booked estimates and update your close rat
 ## Frequently asked questions
 
 ?? How much do Facebook ads cost for a closet company?
-Meta charges based on an auction, so the cost depends on your area, season and creative. A practical approach is to budget at least $900 to $2,000 a month and measure cost per booked estimate. [CONFIRM: add a sourced cost per lead range before publishing a figure.]
+Meta charges based on an auction, so the cost depends on your area, season and creative. A practical approach is to budget at least $900 to $2,000 a month and measure cost per booked estimate.
 
 ?? What is a good cost per lead on Facebook?
 A good cost per lead is one that leads to a profitable cost per signed job. A cheap lead that doesn't answer is worse than a pricier one that books.

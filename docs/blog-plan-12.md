@@ -27,3 +27,6 @@ Datos de Ubersuggest, EE. UU., 22 dic 2026. Las keywords con "closet" tienen vol
 | Alianzas con diseñadores, realtors y constructores | por validar [CONFIRM] | ? | ? | Fuente de leads de mayor ticket, complemento a ads |
 
 Alternativa descartada: "closet design software" (390, SD 16) atrae sobre todo a homeowners y DIY.
+
+## Calendario (publish_date en el front matter, 9:00 hora del sitio)
+Mes 1 sale al unir el PR. Mes 2: 2, 9, 16 y 23 feb 2027. Mes 3: 2, 9, 16 y 23 mar 2027 (fechas propuestas, editables). `content-sync.php` programa (`future`) los que tienen fecha futura; WordPress los publica solo.

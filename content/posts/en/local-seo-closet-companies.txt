@@ -3,6 +3,7 @@ title: "Local SEO for Closet Companies: How to Show Up When Homeowners Search"
 seo_title: Local SEO for Closet Companies: A Practical Plan
 excerpt: Local SEO for closet companies: city pages, your Google profile, reviews and photos that help homeowners find you without paying for every click.
 category: Local visibility
+publish_date: 2027-02-09
 image: blog-mesa.webp
 ---
 **Short answer:** Local SEO is the work that makes your closet company appear when homeowners in your area search Google. The core is four things: a complete Google Business Profile, a website with a page for each city and service you cover, steady reviews and consistent business details across the web. It takes months, but unlike ads it keeps working when you stop paying.
@@ -48,7 +49,7 @@ Your name, address, phone number and website should be identical on your site, y
 
 - Ask for reviews after every install.
 - Get listed in local directories and chambers of commerce you actually belong to.
-- Share projects with designers, realtors and builders who may link to you. See [partnerships](/en/closet-partnerships-designers-realtors-builders/).
+- Share projects with designers, realtors and builders who may link to you.
 
 !cta
 

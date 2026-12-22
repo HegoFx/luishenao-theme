@@ -3,6 +3,7 @@ title: "Closet Ad Creative: What to Show in Facebook and Instagram Ads"
 seo_title: Closet Ads Creative: What to Show on Facebook and IG
 excerpt: Closet ad creative that gets homeowners to book: the photos, videos, headlines and offers to test, and what to avoid in Facebook and Instagram ads.
 category: Meta Ads
+publish_date: 2027-03-09
 image: bts-grabando.webp
 ---
 **Short answer:** The best closet ads show a real transformation from your own work, speak to one specific problem and offer one clear next step. Test short videos and before and after photos of finished closets, with a headline about the homeowner's problem (clutter, no space, an outdated closet) and a call to action like "Book a free design consultation." Skip stock photos and generic "Best closets in town" copy.
@@ -16,7 +17,7 @@ Closet is one of the most visual home projects. Your creative does most of the s
 | Before and after photo | Messy closet next to the finished one | Makes the change obvious in a second |
 | Short install video | The closet being finished or revealed | Shows craft and builds trust |
 | Walkthrough of a finished closet | Slow pan of lighting, drawers, shoe storage | Lets homeowners picture it in their home |
-| Homeowner reaction | A real client seeing the result | Social proof [CONFIRM: only with client's permission] |
+| Homeowner reaction | A real client seeing the result | Social proof (only with the client's permission) |
 | You on camera | A short explanation by the owner | People hire people they trust |
 
 ## What makes a closet photo or video work
@@ -42,8 +43,8 @@ Then give one reason to act and one next step. Keep claims honest: don't promise
 A clear, low-friction offer works better than a vague one. Examples:
 
 - Free in-home design consultation
-- Free design and 3D preview [CONFIRM only if you really provide it]
-- Limited install slots this month [CONFIRM only if true]
+- Free design and 3D preview (only if you really provide it)
+- Limited install slots this month (only if true)
 
 Avoid fake urgency. Homeowners notice.
 
