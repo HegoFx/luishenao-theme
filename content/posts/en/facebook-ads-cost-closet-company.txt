@@ -3,6 +3,7 @@ title: "Facebook Ads for Closet Companies: Budget, Cost per Lead and Cost per Si
 seo_title: Facebook Ads Cost for Closet Companies: Budget Math
 excerpt: Facebook ads cost for closet companies: how to set a monthly budget and work out cost per lead, per booked estimate and per signed job with your own numbers.
 category: Meta Ads
+publish_date: 2027-01-19
 image: blog-mesa.webp
 ---
 **Short answer:** Don't ask what a Facebook lead costs. Ask what a signed closet job costs. A cheap lead that never answers is the most expensive one. Work backwards from your average job, your close rate and how many estimates you can run each week, then set the budget for the number of booked estimates you want. Plan for at least $900 to $2,000 a month in ad spend, and judge results after a full month.

@@ -28,5 +28,7 @@ Datos de Ubersuggest, EE. UU., 22 dic 2026. Las keywords con "closet" tienen vol
 
 Alternativa descartada: "closet design software" (390, SD 16) atrae sobre todo a homeowners y DIY.
 
-## Calendario (publish_date en el front matter, 9:00 hora del sitio)
-Mes 1 sale al unir el PR. Mes 2: 2, 9, 16 y 23 feb 2027. Mes 3: 2, 9, 16 y 23 mar 2027 (fechas propuestas, editables). `content-sync.php` programa (`future`) los que tienen fecha futura; WordPress los publica solo.
+## Calendario (decisión de Luis, 22 dic 2026)
+Un artículo por semana, 12 martes seguidos a las 9:00 (hora del sitio), del 29 dic 2026 al 16 mar 2027, en este orden: mes 1, mes 2, mes 3. Cada archivo lleva `publish_date`. Si el PR se une después del 29 dic, hay que correr las fechas: las que ya pasaron se publican de golpe. `content-sync.php` programa (`future`) las fechas futuras y WordPress las publica solo.
+
+Precio citado en el artículo de agencia: USD 699 al mes, tarifa de fundador para los primeros 5 negocios (el publicado hoy). Actualizarlo si cambia `inc/offer.php`.
