@@ -1,0 +1,71 @@
+---
+title: "Speed to Lead for Closet Companies: Why the First Hour Decides the Estimate"
+seo_title: Speed to Lead for Closet Companies: Reply in 5 Minutes
+excerpt: Speed to lead for closet companies: why a homeowner who requests a design consultation goes cold fast, and the exact reply system that books the estimate.
+category: Lead follow-up
+image: whatsapp-manos.webp
+---
+**Short answer:** Speed to lead is how fast you reply after a homeowner raises their hand. For a custom closet company, the goal is a text within 5 minutes and a call attempt right after, every day of the week. The homeowner filled out forms for two or three companies. The first one who sounds like a real person usually gets the estimate.
+
+Most closet owners blame their ads when leads "don't answer." Often the lead did answer, just not you, because you were on a job site, in an install or at dinner when the form came in.
+
+## Why speed matters more for closets than for most trades
+
+A closet is a project people browse at night. They see a photo, tap, fill out a form and go back to scrolling. Two things happen next:
+
+- **Intent fades fast.** The decision was made in the moment. An hour later they are watching TV.
+- **Competitors are one tap away.** The same homeowner often requested a quote from a franchise or another local shop.
+
+The best-known research on this is a Harvard Business Review study of 1.25 million sales leads. Firms that tried to contact a lead within an hour were nearly seven times as likely to have a real conversation with the decision maker as firms that waited just one hour longer ([Oldroyd, McElheran and Elkington, "The Short Life of Online Sales Leads"](https://scholarsarchive.byu.edu/facpub/9711)). The data comes from many industries, not closets, so use it as a direction, not a promise.
+
+## The 5-minute reply system
+
+You don't need to sit on your phone all day. You need a system that answers for you and alerts you.
+
+1. **Instant automatic text.** The moment the form is submitted, the homeowner gets a text from your business number: who you are, what they asked for and what happens next.
+2. **Alert to your phone.** You get a notification with their name, zip code, budget range and project type.
+3. **Call attempt within 5 minutes** when you can. If you can't, the automatic text already bought you time.
+4. **Two follow-ups the same day,** one text and one call, at different hours.
+5. **One more attempt the next morning.** Stop after that, and don't pester.
+
+## What to say in the first text
+
+Short, human, and a question they can answer in one word:
+
+> Hi [Name], this is [Your name] from [Company]. I saw your request for a custom closet in [zip code]. Are you looking at the walk-in or the reach-in? I can get you a quick design consultation this week.
+
+Avoid links in the first text, long paragraphs and anything that reads like a mass message.
+
+!cta
+
+## How to measure your speed to lead
+
+Pull your last 20 leads and write down two numbers for each: the time the form arrived and the time of your first reply. If you don't have those timestamps, that is the first problem to fix. Then count how many replied, how many booked and how many ghosted.
+
+| Metric | What it tells you |
+|---|---|
+| Median time to first reply | If it is over an hour, you are probably losing leads you already paid for |
+| % of leads reached by phone or text | Your real contact rate, not the lead count |
+| % of reached leads who book a consultation | Quality of the lead plus quality of your first conversation |
+| % of leads never contacted | The most expensive number in your business |
+
+## Things that slow closet companies down
+
+- **Only the owner can reply.** Put the system in place so replies don't depend on you being free.
+- **Leads land in an email nobody checks.** Route them to your phone as a text alert.
+- **Replying only during business hours.** Many homeowners submit at night. The automatic text covers that gap.
+- **No qualifying questions.** If the form asks for budget and timeline, your reply can be specific and you can prioritize the best leads first.
+
+## Frequently asked questions
+
+?? What is speed to lead?
+It is the time between a prospect requesting information and your first real reply. Shorter is better, and the first company to respond usually has the advantage.
+
+?? What is a good response time for a closet company?
+Aim for under 5 minutes with an automatic text, and a personal reply within 30 minutes during working hours. Check your own numbers with your last 20 leads.
+
+?? Does an automatic text count as a reply?
+It helps because the homeowner knows you received the request. But it works best when a real person follows up quickly, so the automatic text should invite a short answer, not replace the conversation.
+
+?? Why do Facebook leads not answer my calls?
+Common reasons are a slow first reply, a form that doesn't ask qualifying questions and calls from an unknown number. Read [Facebook Ads for Leads](/en/facebook-ads-for-leads/) for the form setup that fixes most of this.
