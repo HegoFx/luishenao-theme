@@ -1,0 +1,70 @@
+# Indexing switch for closetleadgen.com. By default it only REPORTS (blog_public, robots.txt,
+# sitemap, llms.txt, home URL). With input enable=true it sets blog_public=1, flushes rewrites and
+# caches, and checks the public URLs. Refuses to enable if home is not the final domain.
+# Only touches the staging WP root (which now serves closetleadgen.com).
+name: Indexación (estado y activación)
+
+on:
+  workflow_dispatch:
+    inputs:
+      enable:
+        description: 'true = activar indexación (blog_public=1). false = solo reporte'
+        default: 'false'
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/wp-index.yml']
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configurar SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          for i in 1 2 3 4 5; do
+            ssh-keyscan -T 15 -p "${{ secrets.SSH_PORT }}" "${{ secrets.SSH_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ] && break
+            echo "ssh-keyscan intento $i falló, reintentando..."; sleep $((i * 5))
+          done
+          [ -s ~/.ssh/known_hosts ]
+
+      - name: Estado y activación
+        env:
+          THEME_PATH: ${{ secrets.THEME_PATH }}
+          ENABLE: ${{ github.event.inputs.enable }}
+        run: |
+          ssh -p "${{ secrets.SSH_PORT }}" -i ~/.ssh/id_ed25519 \
+            "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" \
+            "THEME_PATH='$THEME_PATH' ENABLE='$ENABLE' bash -s" <<'EOF'
+          set -e
+          WP_ROOT="$(cd "$THEME_PATH/../../.." && pwd)"
+          case "$WP_ROOT" in *hostingersite.com/public_html) ;; *) echo "No es el staging: $WP_ROOT"; exit 1 ;; esac
+          wp() { command wp --path="$WP_ROOT" "$@"; }
+          section() { echo; echo "===== $1 ====="; }
+          HOME_URL="$(wp option get home)"
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+
+          section "Antes"
+          echo "home: $HOME_URL"
+          echo "blog_public: $(wp option get blog_public)"
+          [ -f "$WP_ROOT/robots.txt" ] && { echo "robots.txt FÍSICO:"; cat "$WP_ROOT/robots.txt"; } || echo "robots.txt virtual"
+          [ -f "$WP_ROOT/llms.txt" ] && echo "AVISO: llms.txt físico presente" || echo "Sin llms.txt físico"
+
+          if [ "$ENABLE" = "true" ]; then
+            section "Activando"
+            case "$HOME_URL" in https://closetleadgen.com) ;; *) echo "home no es https://closetleadgen.com, no activo"; exit 1 ;; esac
+            wp option update blog_public 1
+            wp rewrite flush 2>&1 || true
+            wp cache flush 2>&1 || true
+            wp litespeed-purge all 2>&1 || true
+          fi
+
+          section "Después"
+          echo "blog_public: $(wp option get blog_public)"
+          for p in robots.txt wp-sitemap.xml llms.txt ""; do
+            echo "--- $HOME_URL/$p"
+            curl -sk -A "$UA" -o /tmp/idx.out -w "HTTP %{http_code}\n" "$HOME_URL/$p"
+            case "$p" in robots.txt|llms.txt) head -25 /tmp/idx.out ;; wp-sitemap.xml) head -c 800 /tmp/idx.out; echo ;; "") grep -oiE '<meta name="robots"[^>]*>|<link rel="(canonical|alternate)"[^>]*>' /tmp/idx.out | head -8 ;; esac
+          done
+          EOF

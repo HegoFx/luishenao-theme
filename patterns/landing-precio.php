@@ -37,7 +37,7 @@ $lh_p = lh_pricing();
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><?php echo lh_f( 'Tarifa de fundador solo para los primeros {spots_total} negocios. Después, el valor regular es {regular} al mes.' ); ?></p>
+<p><?php echo lh_f( 'Tarifa de fundador solo para los primeros {spots_total} negocios, sin fecha de cierre. Cuando se llenen los cupos, la tarifa de fundador se retira y el precio pasa a ser el valor regular de {regular} al mes.' ); ?></p>
 <!-- /wp:paragraph -->
 
 
