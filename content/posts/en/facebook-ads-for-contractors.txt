@@ -3,11 +3,13 @@ title: "Facebook Ads for Contractors: A Playbook for Closet and Home Renovation 
 seo_title: Facebook Ads for Contractors: Closet & Remodel Playbook
 excerpt: Facebook ads for contractors that book estimates: targeting, creative, offer, budget and follow-up for closet and home renovation companies.
 category: Meta Ads
-image: homeowners-closet.webp
+image: facebook-ads-for-contractors.webp
 ---
 **Short answer:** Facebook ads work for contractors when you target homeowners within your real service radius, show your own finished projects, offer a clear next step like a free design consultation, ask qualifying questions in the form and call back within minutes. Start with at least $30 a day for a month, test two or three ads, and judge them by cost per booked estimate.
 
 This playbook is written for custom closet companies, but it applies to most home renovation contractors who sell projects from $3,000 up.
+
+![The six parts of a Facebook ad that books estimates](facebook-ads-for-contractors-diagram.webp)
 
 ## 1. Targeting: smaller is usually better
 
@@ -25,6 +27,8 @@ The best performing creative for home renovation is almost always real:
 - **Client reaction**, if a client agrees to be filmed.
 
 Stock photos look like every other ad. Your own installs look like proof.
+
+![Installer tool bag on the floor of a freshly built custom closet](facebook-ads-for-contractors-foto.webp)
 
 ## 3. The offer: make the next step easy
 

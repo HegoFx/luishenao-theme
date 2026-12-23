@@ -696,3 +696,8 @@ html[data-theme="light"] body.lh-lab { --grad: linear-gradient(90deg, #1F3FD1 0%
 .lh-car-dots button::before { content: ''; width: 8px; height: 8px; border-radius: 99px; background: currentColor; opacity: .35; transition: width .25s, opacity .25s; }
 .lh-car-dots button[aria-current="true"]::before { width: 22px; opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .lh-car-slide, .lh-car-dots button::before { transition: none; } }
+
+/* Valor regular como contraste (no escalera) */
+.lh-lab .lh-was { margin: 0 0 -6px; opacity: .75; font-size: 1.05rem; }
+.lh-lab .lh-was s { text-decoration-thickness: 2px; font-weight: 700; margin-right: 6px; }
+.lh-lab .lh-was span { text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; }

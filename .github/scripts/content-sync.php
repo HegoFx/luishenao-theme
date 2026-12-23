@@ -99,6 +99,7 @@ function lh_sync_find( $type, $slug, $lang ) {
 
 /** Create or update one item; returns its ID (0 when skipped). */
 function lh_sync_upsert( array $it, $existing_id, $backup_dir, array &$report ) {
+	$it['content'] = str_replace( '{{theme}}', untrailingslashit( get_template_directory_uri() ), $it['content'] );
 	$hash = md5( $it['content'] );
 	$data = array(
 		'post_type'    => $it['type'],
@@ -110,6 +111,15 @@ function lh_sync_upsert( array $it, $existing_id, $backup_dir, array &$report ) 
 	);
 	if ( ! empty( $it['slug'] ) ) {
 		$data['post_name'] = $it['slug'];
+	}
+	// Scheduled post: publish_date (YYYY-MM-DD) in the future -> WordPress publishes it on that day at 9:00.
+	if ( 'post' === $it['type'] && ! empty( $it['publish_date'] ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', $it['publish_date'] ) ) {
+		$when = $it['publish_date'] . ' 09:00:00';
+		if ( strtotime( get_gmt_from_date( $when ) . ' UTC' ) > time() ) {
+			$data['post_status']   = 'future';
+			$data['post_date']     = $when;
+			$data['post_date_gmt'] = get_gmt_from_date( $when );
+		}
 	}
 	$action = 'creado';
 	if ( $existing_id ) {

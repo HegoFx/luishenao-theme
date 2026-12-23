@@ -3,7 +3,7 @@ title: "Cómo hacer publicidad en Facebook para tu negocio de closets (paso a pa
 seo_title: Cómo hacer publicidad en Facebook para tu negocio
 excerpt: Cómo hacer publicidad en Facebook para tu negocio de closets: paso a paso, cuánto cuesta y los errores que más dinero queman.
 category: Meta Ads
-image: bts-grabando.webp
+image: como-hacer-publicidad-en-facebook.webp
 ---
 **Respuesta corta:** para hacer publicidad en Facebook que te traiga clientes necesitas una página de negocio, una cuenta publicitaria a tu nombre en el Administrador de anuncios, una campaña con el objetivo de clientes potenciales, anuncios con fotos o videos de tus propios trabajos y un formulario que pregunte presupuesto, timeline y zip code. La publicidad en Facebook no tiene un precio fijo: tú decides cuánto gastar, y para un negocio de closets lo recomendable es empezar con al menos $30 al día durante un mes.
 
@@ -26,6 +26,8 @@ image: bts-grabando.webp
 7. **Conecta el formulario a tu celular** para recibir cada cliente por WhatsApp o mensaje de texto en el momento.
 8. **Responde en menos de 5 minutos.** Quien contesta primero normalmente gana la visita.
 
+![Pasos para crear un anuncio que trae clientes de closets](como-hacer-publicidad-en-facebook-diagram.webp)
+
 ## ¿Cuánto cuesta la publicidad en Facebook?
 
 Tú decides el presupuesto. Facebook no te cobra una tarifa fija: te cobra según el presupuesto diario o total que pongas. Lo que cambia según tu zona y tus anuncios es cuántos clientes consigues con ese dinero.
@@ -43,6 +45,8 @@ Con menos dinero que eso, los datos no alcanzan para saber qué funciona.
 ## "Promocionar publicación" no es lo mismo que anunciarte
 
 El botón azul de "Promocionar" está pensado para conseguir likes, comentarios y vistas. Se ve bonito, pero la gente que da like no es la misma que paga $6,000 por un closet. Para recibir clientes usa una campaña de clientes potenciales en el Administrador de anuncios, con formulario y preguntas de filtro.
+
+![Celular en un aro de luz grabando un closet terminado](como-hacer-publicidad-en-facebook-foto.webp)
 
 ## Los errores que más dinero queman
 

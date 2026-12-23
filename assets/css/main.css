@@ -642,3 +642,6 @@ html.lh-menu-open .lh-top { opacity: 0; pointer-events: none; }
 .lh-cal .lh-consent a { color: var(--ink) !important; text-decoration: underline; }
 .lh-guarantee a { color: var(--accent-d) !important; white-space: nowrap; }
 @media (max-width: 820px) { .lh-get .lh-gain:last-child { grid-column: auto; } }
+.lh-prose figure.lh-fig { margin: 2.2em 0; }
+.lh-prose figure.lh-fig img { width: 100%; height: auto; display: block; }
+.lh-prose figure.lh-fig figcaption { margin-top: .6em; font-size: 15px; opacity: .7; text-align: center; }

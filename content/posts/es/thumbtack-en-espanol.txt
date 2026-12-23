@@ -3,7 +3,7 @@ title: "Thumbtack en español: cómo funciona para contratistas y si le conviene
 seo_title: Thumbtack en español: cómo funciona y si te conviene
 excerpt: Thumbtack en español: cómo funciona para contratistas, cuánto cuesta cada lead y si le conviene a tu negocio de closets.
 category: Plataformas de leads
-image: whatsapp-manos.webp
+image: thumbtack-en-espanol.webp
 ---
 **Respuesta corta:** Thumbtack es una plataforma donde los home owners piden un servicio y varios profesionales de su zona pueden responder. Tú pagas por los clientes que te contactan o que aceptas, con un presupuesto semanal que tú defines. La app y la mayoría de los perfiles funcionan en inglés, aunque el centro de ayuda tiene artículos en español. Para un negocio de closets puede servir para arrancar, pero casi siempre compites por precio con otros contratistas por el mismo cliente.
 
@@ -15,6 +15,8 @@ image: whatsapp-manos.webp
 4. **Pagas por lead.** El precio depende de la categoría, la zona y el tipo de trabajo. Revisa siempre el precio actual dentro de tu cuenta, porque cambia.
 
 Lo importante: ese mismo home owner suele recibir respuesta de varios profesionales. El que contesta primero y con mejor precio normalmente gana la visita.
+
+![Bolsa de herramientas y tablas de madera en un closet en construcción](thumbtack-en-espanol-foto.webp)
 
 ## ¿Thumbtack está en español?
 
@@ -42,6 +44,8 @@ En parte. La aplicación para profesionales y la mayoría de lo que ve el client
 ## ¿Thumbtack o Angi?
 
 Funcionan parecido: los dos venden solicitudes de clientes y casi siempre las comparten con varios profesionales. Angi suele tener más volumen en algunas zonas y Thumbtack te da más control con el presupuesto semanal. Si quieres probar uno, prueba uno a la vez y mide cuánto te cuesta cada closet vendido, no cada lead. Te lo explico a fondo en [Angi Leads en español](/angi-leads-en-espanol/).
+
+![Thumbtack y Angi: parecidos, ambos comparten solicitudes](thumbtack-en-espanol-diagram.webp)
 
 ## La alternativa: clientes que son solo tuyos
 

@@ -3,7 +3,7 @@ title: "¿Qué es un lead? Y cuál vale la pena pagar si tienes un negocio de cl
 seo_title: ¿Qué es un lead? Y cuál vale la pena pagar (closets)
 excerpt: ¿Qué es un lead? La diferencia entre lead, lead calificado y cliente, y cuál vale la pena pagar si tienes un negocio de closets.
 category: Conseguir clientes
-image: reunion-dueno.webp
+image: que-es-un-lead.webp
 ---
 **Respuesta corta:** un lead es una persona que mostró interés en tu servicio y te dejó sus datos para que la contactes: nombre, teléfono, WhatsApp o correo. En un negocio de closets, un lead puede ser alguien que llenó un formulario en Facebook, te escribió por Instagram o pidió un estimate en Angi. Lo que importa no es cuántos leads recibes, sino cuántos tienen presupuesto, timeline y están en tu zona.
 
@@ -17,6 +17,8 @@ image: reunion-dueno.webp
 | Cliente | Firmó y pagó el depósito | Closet vendido |
 
 La mayoría de los dueños de negocio pagan por la primera fila y esperan resultados de la última. Ahí se pierde el dinero.
+
+![De lead a cliente: las cuatro etapas](que-es-un-lead-diagram.webp)
 
 ## Los tipos de lead que vas a encontrar
 
@@ -37,6 +39,8 @@ Antes de manejar a un estimate, confirma cuatro cosas:
 Lo ideal es que estas preguntas se respondan solas, en el formulario del anuncio, antes de que el lead llegue a tu WhatsApp. Así solo hablas con quien tiene sentido.
 
 !cta
+
+![Tarjeta con datos de contacto y una llave antigua sobre una tela de lino](que-es-un-lead-foto.webp)
 
 ## ¿Cuánto deberías pagar por un lead?
 

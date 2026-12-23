@@ -1,0 +1,85 @@
+---
+title: "Facebook Ads for Closet Companies: Budget, Cost per Lead and Cost per Signed Job"
+seo_title: Facebook Ads Cost for Closet Companies: Budget Math
+excerpt: Facebook ads cost for closet companies: how to set a monthly budget and work out cost per lead, per booked estimate and per signed job with your own numbers.
+category: Meta Ads
+publish_date: 2027-01-19
+image: facebook-ads-cost-closet-company.webp
+---
+**Short answer:** Don't ask what a Facebook lead costs. Ask what a signed closet job costs. A cheap lead that never answers is the most expensive one. Work backwards from your average job, your close rate and how many estimates you can run each week, then set the budget for the number of booked estimates you want. Plan for at least $900 to $2,000 a month in ad spend, and judge results after a full month.
+
+Cost benchmarks online change by market and season, so this article gives you a method, not a magic number.
+
+## The four costs that matter
+
+| Cost | How to calculate | Why it matters |
+|---|---|---|
+| Cost per lead | Ad spend ÷ form submissions | The number Meta shows you. Easy to improve, easy to fake |
+| Cost per reached lead | Ad spend ÷ leads who answered | Shows if your follow-up works |
+| Cost per booked estimate | Ad spend ÷ estimates on your calendar | The number to manage the campaign by |
+| Cost per signed job | Ad spend ÷ jobs signed | The number that decides if ads are profitable |
+
+## Work backwards from your goal
+
+Here is an example with round numbers, not a promise of what you'll see.
+
+- Average closet job: $6,000
+- You want 3 more signed jobs a month
+- Your close rate from estimates is 30%, so you need 10 estimates
+- 60% of leads you reach book an estimate, so you need about 17 reached leads
+- About half of leads answer, so you need about 34 leads
+
+If your spend was $1,500, that is about $44 per lead, $150 per booked estimate and $500 per signed job on a $6,000 job. Replace each number with your own.
+
+Your close rate and show-up rate are the biggest unknowns. If you don't know them, use your last 20 estimates to calculate them.
+
+![Example funnel from $1,500 of ad spend to 3 signed jobs](facebook-ads-cost-closet-company-diagram.webp)
+
+## How much should you spend per month?
+
+Three rules:
+
+1. **Spend enough to learn.** Below roughly $30 a day, many campaigns don't collect enough data in a month to make decisions. See [Facebook Ads for Contractors](/en/facebook-ads-for-contractors/).
+2. **Spend what your calendar can handle.** If you can only run 6 estimates a week, don't buy more leads than that.
+3. **Separate ad spend from fees.** If someone manages your ads, know what goes to the platform and what goes to the manager.
+
+## What changes your cost per signed job
+
+- **The form.** Questions about budget, timeline and zip code cut the number of leads and raise the quality. See [Facebook Ads for Leads](/en/facebook-ads-for-leads/).
+- **Your reply speed.** Slow replies raise your cost per booked estimate without touching the ad. See [Speed to Lead for Closet Companies](/en/speed-to-lead-closet-companies/).
+- **The creative.** Real photos and videos of your own work usually outperform stock images.
+- **Your service area.** A tight radius around where you can actually install avoids wasted leads.
+- **Your estimate process.** Reminders before the visit lower no-shows.
+
+!cta
+
+![Brass scale balancing coins against a finish sample on a closet designer desk](facebook-ads-cost-closet-company-foto.webp)
+
+## How to track it without a complicated setup
+
+1. Add a source to every lead (Facebook, Google, referral).
+2. Track three dates per lead: lead received, estimate held, job signed.
+3. Review monthly: spend, leads, booked estimates, signed jobs.
+4. Compare cost per signed job to your average gross margin.
+
+If you can't track signed jobs, track booked estimates and update your close rate every 20 estimates.
+
+## When to stop, change or scale
+
+- **Stop or change** if you spent a full month, replied fast and cost per booked estimate is well above what your margin supports.
+- **Change the creative or form** if you get leads but few answer.
+- **Scale slowly** when cost per booked estimate is stable for a few weeks. Raise the budget in small steps.
+
+## Frequently asked questions
+
+?? How much do Facebook ads cost for a closet company?
+Meta charges based on an auction, so the cost depends on your area, season and creative. A practical approach is to budget at least $900 to $2,000 a month and measure cost per booked estimate.
+
+?? What is a good cost per lead on Facebook?
+A good cost per lead is one that leads to a profitable cost per signed job. A cheap lead that doesn't answer is worse than a pricier one that books.
+
+?? How many leads do I need for one closet sale?
+It depends on how many answer, how many book and how many you close. Use your own last 20 estimates to calculate it, then use the backwards method in this article.
+
+?? Is $500 a month enough for Facebook ads?
+It is usually thin for a local closet campaign, because you may not get enough data to compare ads in a month. If you start there, run one ad set and judge by booked estimates.

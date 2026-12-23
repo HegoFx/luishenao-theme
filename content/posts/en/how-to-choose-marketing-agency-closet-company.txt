@@ -1,0 +1,73 @@
+---
+title: "How to Choose a Marketing Agency for a Closet Company: 10 Questions and Red Flags"
+seo_title: Marketing Agency for a Closet Company: 10 Questions to Ask
+excerpt: How to choose a marketing agency for your closet company: 10 questions to ask, red flags to avoid and what you should own before you sign.
+category: Hiring an agency
+publish_date: 2027-01-12
+image: how-to-choose-marketing-agency-closet-company.webp
+---
+**Short answer:** A good marketing agency for a closet company will give you ownership of your ad account and contacts, report on cost per booked estimate (not clicks), explain how leads are filtered and follow up, and put the contract terms in plain language. If an agency can't answer the 10 questions below clearly, keep looking.
+
+**Disclosure:** I'm Luis Henao and I run a done-for-you Meta ads service for custom closet companies. That is a conflict of interest, so I wrote this as a checklist you can use on any agency, including me.
+
+## Why this decision is risky for closet owners
+
+Closets are a niche sale. The homeowner needs a design consultation, the ticket is a few thousand dollars and the job depends on a good estimate visit. Generic agencies often optimize for what is easy to report: impressions, clicks and cheap leads. None of those pay your installers.
+
+## 10 questions to ask before you sign
+
+1. **Who owns the ad account, the pixel and the lead list?** The right answer is you. If they run ads from their own account, you leave with nothing.
+2. **What will you report every month?** Look for leads, booked estimates and cost per booked estimate. Clicks and likes are not enough.
+3. **How do you filter leads?** Ask about the form questions: budget, timeline, zip code. Without them, you get names, not buyers.
+4. **What happens in the first 5 minutes after a lead arrives?** Ask about automatic texts and alerts. See [Speed to Lead for Closet Companies](/en/speed-to-lead-closet-companies/).
+5. **Who makes the creative, and will it use my real projects?** Stock photos make closets look like everyone else's.
+6. **How much of my money goes to ads, and how much to you?** Ad spend should go straight to the ad platform, with your own payment method if possible.
+7. **What is the minimum term and how do I leave?** Read the cancellation terms before the price.
+8. **What results do you promise?** Be careful with guaranteed sales. Nobody controls how you close. Reasonable promises are about what they deliver (ads live by a date, leads that meet agreed criteria).
+9. **Can I talk to a client in a similar business?** Ask for a real reference.
+10. **What do you need from me?** Good answers include replying fast, sharing photos and giving feedback on lead quality.
+
+![Three things to check in any agency: ownership, results and contract](how-to-choose-marketing-agency-closet-company-diagram.webp)
+
+## Red flags
+
+- They talk about "likes", "reach" and "engagement" more than booked estimates.
+- They won't show you the ad account.
+- The contract locks you in with no way out.
+- Their plan is the same for a closet company and a restaurant.
+- They promise a specific number of sales.
+- They sell you a website, SEO, social posts and ads all at once before you have a working lead process.
+
+## What a fair setup looks like
+
+| Item | Fair | Warning |
+|---|---|---|
+| Ad account | In your name | In the agency's name |
+| Ad budget | Paid by you directly to the platform | Bundled into one fee you can't see |
+| Reporting | Cost per booked estimate | Impressions and clicks |
+| Contract | Plain language, clear exit | Long lock-in, vague cancellation |
+| Follow-up | Defined speed and process | "Leads will come to you" |
+
+!cta
+
+![Meeting table with a laptop and notebook in a bright office with built-in shelving](how-to-choose-marketing-agency-closet-company-foto.webp)
+
+## Agency, freelancer or doing it yourself?
+
+- **Doing it yourself** costs the least money and the most time. It works if you can commit a few hours a week. Start with [Facebook Ads for Contractors](/en/facebook-ads-for-contractors/).
+- **A freelancer** can be a good fit if you find one who has run ads for home service businesses and shows real accounts.
+- **An agency or done-for-you service** makes sense when your calendar is the bottleneck and you'd rather run installs than ad accounts.
+
+## Frequently asked questions
+
+?? How much does a marketing agency charge for a closet company?
+It varies widely, and many agencies charge a monthly fee on top of your ad spend. Ask for the total monthly cost, the ad budget and what is included in writing. For reference, my own service for closet companies is $699 a month at the founder rate, for the first 5 businesses. The ad budget is separate and goes straight from you to Meta.
+
+?? Should I hire an agency that specializes in closets?
+It helps because they know the sale, the sales cycle and the questions to ask homeowners. But ask for proof of how they work, not only the niche.
+
+?? What should I own after working with an agency?
+Your ad account, your pixel, your contact list, your creative and your reports. These should still be yours if you leave.
+
+?? How long before I know if an agency works?
+Give a campaign at least a month of real spend and judge it by booked estimates and cost per booked estimate, not by the first week.

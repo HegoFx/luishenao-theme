@@ -8,6 +8,7 @@ Source format (one file per page or post, content/<pages|posts>/<es|en>/<slug>.t
     category: ...           posts only
     image: file.webp        featured image, from assets/img
     seo_title: ...          optional, shorter title for Google (60 characters max)
+    publish_date: YYYY-MM-DD  posts only, optional: scheduled for that day at 9:00 (site time); empty = publish now
     template: page-landing  optional page template
     pair: about             pages only: same key in es and en links the two translations
     ---
@@ -18,11 +19,13 @@ Source format (one file per page or post, content/<pages|posts>/<es|en>/<slug>.t
     | table | header |     (first row is the header)
     ?? Question            (next lines: the answer; becomes a Details block and FAQPage schema)
     !cta                   call-to-action box for the language
+    ![alt text](file.webp "optional caption")   image from assets/img, alone on its line
 """
 import html
 import json
 import pathlib
 import re
+import struct
 import sys
 
 ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.')
@@ -52,8 +55,45 @@ def para(text):
     return f'<!-- wp:paragraph -->\n<p>{inline(text)}</p>\n<!-- /wp:paragraph -->'
 
 
+def webp_size(path):
+    """Width and height of a WebP file (VP8, VP8L or VP8X), without extra libraries."""
+    b = pathlib.Path(path).read_bytes()
+    kind = b[12:16]
+    if kind == b'VP8X':
+        return 1 + int.from_bytes(b[24:27], 'little'), 1 + int.from_bytes(b[27:30], 'little')
+    if kind == b'VP8L':
+        v = struct.unpack('<I', b[21:25])[0]
+        return (v & 0x3FFF) + 1, ((v >> 14) & 0x3FFF) + 1
+    if kind == b'VP8 ':
+        w, h = struct.unpack('<HH', b[26:30])
+        return w & 0x3FFF, h & 0x3FFF
+    raise ValueError(f'{path}: not a WebP file')
+
+
+def image_block(line):
+    m = re.match(r'^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$', line.strip())
+    if not m:
+        return None
+    alt, name, cap = m.group(1), m.group(2), m.group(3)
+    f = ROOT / 'assets' / 'img' / name
+    if not f.exists():
+        raise ValueError(f'image not found: assets/img/{name}')
+    if not alt:
+        raise ValueError(f'image without alt text: {name}')
+    w, h = webp_size(f)
+    src = '{{theme}}/assets/img/' + name
+    caption = f'<figcaption class="wp-element-caption">{inline(cap)}</figcaption>' if cap else ''
+    return ('<!-- wp:image {"sizeSlug":"large","className":"lh-fig"} -->\n'
+            f'<figure class="wp-block-image size-large lh-fig"><img src="{src}" alt="{html.escape(alt)}" width="{w}" height="{h}" loading="lazy"/>{caption}</figure>\n'
+            '<!-- /wp:image -->')
+
+
 def block(lines, lang):
     first = lines[0]
+    if first.startswith('!['):
+        img = image_block(first)
+        if img:
+            return img
     if first.startswith('### '):
         return f'<!-- wp:heading {{"level":3}} -->\n<h3 class="wp-block-heading">{inline(first[4:])}</h3>\n<!-- /wp:heading -->'
     if first.startswith('## '):
@@ -110,6 +150,7 @@ def convert(path, kind, lang):
         'template': meta.get('template', ''),
         'pair': meta.get('pair', ''),
         'seo_title': meta.get('seo_title', ''),
+        'publish_date': meta.get('publish_date', ''),
         'words': words,
         'content': '\n\n'.join(block(c, lang) for c in chunks),
     }

@@ -3,7 +3,7 @@ title: "Google Ads vs Facebook Ads for Custom Closet Companies: Where to Spend F
 seo_title: Google Ads vs Facebook Ads for Custom Closet Companies
 excerpt: Google Ads vs Facebook Ads for custom closet companies: intent, cost and which to fund first on a $900 to $2,000 monthly budget.
 category: Meta Ads
-image: blog-mesa.webp
+image: google-ads-vs-facebook-ads.webp
 ---
 **Short answer:** Google Ads captures homeowners who are already searching for "custom closets near me," so the intent is high but clicks are expensive and you compete with franchises. Facebook and Instagram ads reach homeowners before they search, using photos of your work, so each lead costs less but needs filtering. With a budget under about $2,000 a month, most independent closet companies get more booked estimates starting on Meta with a pre-qualifying form, then adding Google once the calendar is steady.
 
@@ -22,6 +22,8 @@ image: blog-mesa.webp
 | Needs filtering | Some | Yes, budget and timeline questions |
 | Time to first leads | Days | Days |
 
+![Google captures intent, Facebook and Instagram create discovery](google-ads-vs-facebook-ads-diagram.webp)
+
 ## Why closets are a visual sale
 
 A custom closet is something people want once they see it. Very few homeowners wake up and search for "walk-in closet with island and LED lighting." They see one, they picture their own messy closet and then they want it. That's why Meta often outperforms Google for this category on a small budget: the format matches how the product gets sold.
@@ -36,6 +38,8 @@ A custom closet is something people want once they see it. Very few homeowners w
 Also look at **Google Local Services Ads** (the ones with the "Google Guaranteed" badge). You pay per lead instead of per click, and they show at the very top of the results. They're worth testing once your reviews are solid.
 
 !cta
+
+![Bright hallway lined with custom closets and warm wood floors](google-ads-vs-facebook-ads-foto.webp)
 
 ## When Facebook and Instagram should come first
 
