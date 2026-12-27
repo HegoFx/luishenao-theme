@@ -24,10 +24,6 @@
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 
-<!-- wp:html -->
-<?php echo lh_ui( 'funnel' ); ?>
-<!-- /wp:html -->
-
 <!-- wp:group {"className":"lh-pains is-3"} -->
 <div class="wp-block-group lh-pains is-3"><!-- wp:group {"className":"lh-pain lh-r"} -->
 <div class="wp-block-group lh-pain lh-r"><!-- wp:paragraph {"className":"is-style-label"} -->
@@ -35,7 +31,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Llegas a un estimate y el homeowner solo quiere comparar precios.</p>
+<p>Llegas a un estimate y el cliente solo quiere comparar precios.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"lh-pain lh-r"} -->
 <div class="wp-block-group lh-pain lh-r"><!-- wp:paragraph {"className":"is-style-label"} -->
@@ -43,7 +39,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Te entran leads y no contestan el teléfono.</p>
+<p>Te llegan contactos y no contestan el teléfono.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"lh-pain lh-r"} -->
 <div class="wp-block-group lh-pain lh-r"><!-- wp:paragraph {"className":"is-style-label"} -->

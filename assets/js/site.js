@@ -59,15 +59,6 @@
 	document.querySelectorAll('.lh-why-img img').forEach(img => gsap.to(img, { yPercent: -8, ease: 'none',
 		scrollTrigger: { trigger: '.lh-why', start: 'top bottom', end: 'bottom top', scrub: true } }));
 
-	/* prices count up each time they come into view */
-	document.querySelectorAll('.lh-amt').forEach(el => {
-		const m = el.textContent.match(/([^\d]*)([\d,]+)/);
-		if (!m) return;
-		const pre = m[1], end = parseInt(m[2].replace(/,/g, ''), 10), o = { v: 0 };
-		const run = () => gsap.fromTo(o, { v: 0 }, { v: end, duration: 1.4, ease: 'power3.out', onUpdate: () => el.textContent = pre + Math.round(o.v).toLocaleString('en-US') });
-		ScrollTrigger.create({ trigger: el, start: 'top 88%', end: 'bottom 10%', onEnter: run, onEnterBack: run });
-	});
-
 	/* footer name rises word by word */
 	document.querySelectorAll('.lh-giant').forEach(el => gsap.fromTo(el.children, { yPercent: 100 }, { yPercent: 0, stagger: .06, duration: 1, ease: 'power4.out',
 		scrollTrigger: { trigger: el, start: 'top 98%', toggleActions: 'play none play reverse' } }));

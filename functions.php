@@ -83,7 +83,7 @@ add_action( 'wp_head', function () {
 add_action( 'wp_head', function () {
 	// On the front page the first visit of a session also gets 'lh-cover', which covers the page
 	// with the closet doors until home.js opens them (no flash of the hero before the doors).
-	$intro = is_front_page() ? "try{if(!sessionStorage.getItem('lh-doors'))d.classList.add('lh-cover')}catch(e){}" : '';
+	$intro = ''; // closet-doors intro removed (Luis, 27 Dec 2026: calmer, more human site)
 	echo "<script>(function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('lh-js');{$intro}setTimeout(function(){if(!window.ScrollTrigger)d.classList.remove('lh-js','lh-cover')},3500)})(document.documentElement)</script>\n";
 }, 0 );
 
@@ -136,6 +136,10 @@ add_action( 'init', function () {
  * and templates. English versions live next to the Spanish ones as *-en / en-* files.
  */
 function lh_is_en() {
+	// content-sync renders patterns from WP-CLI, where Polylang has no current language: lh_ui() sets this so English patterns stay English.
+	if ( isset( $GLOBALS['lh_lang_override'] ) ) {
+		return 'en' === $GLOBALS['lh_lang_override'];
+	}
 	return function_exists( 'pll_current_language' ) && 'en' === pll_current_language( 'slug' );
 }
 

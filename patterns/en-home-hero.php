@@ -22,7 +22,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"is-style-label"} -->
-<p class="is-style-label"><?php $lh_p = lh_pricing(); echo null === $lh_p['left'] ? 'Spots open' : esc_html( sprintf( 'Spots at %s: %d', lh_usd( $lh_p['tier']['price'] ), $lh_p['left'] ) ); ?></p>
+<p class="is-style-label"><?php $lh_p = lh_pricing(); echo esc_html( $lh_p['founder'] ? sprintf( 'Founder rate for the first %d', $lh_p['size'] ) : 'Founder spots are full' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -59,7 +59,7 @@
 <!-- /wp:buttons -->
 
 <!-- wp:paragraph {"className":"is-style-label lh-note"} -->
-<p class="is-style-label lh-note"><?php echo esc_html( 'Founder price ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mo · 3 guarantees in writing · Everything is yours' ); ?></p>
+<p class="is-style-label lh-note"><?php echo esc_html( ( lh_pricing()['founder'] ? 'Founder price ' : 'Price ' ) . lh_usd( lh_pricing()['tier']['price'] ) . '/mo · 3 guarantees in writing · Everything is yours' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

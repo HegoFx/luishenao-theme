@@ -23,7 +23,7 @@ $lh_g = array(
 <!-- /wp:heading -->
 
 <!-- wp:html -->
-<?php echo lh_ui( 'timeline' ); ?>
+<?php echo lh_ui( 'timeline', 'en' ); ?>
 <!-- /wp:html -->
 
 <!-- wp:group {"className":"lh-three"} -->

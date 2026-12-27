@@ -41,9 +41,24 @@ function lh_ui_lead_card( $p ) {
 }
 
 /**
- * Returns the markup of one illustration.
+ * Returns the markup of one illustration. $lang ('es' or 'en') forces the language: patterns are rendered
+ * once by content-sync (no Polylang language there) and stored, so English patterns must pass 'en'.
  */
-function lh_ui( $name ) {
+function lh_ui( $name, $lang = '' ) {
+	$prev = $GLOBALS['lh_lang_override'] ?? null;
+	if ( $lang ) {
+		$GLOBALS['lh_lang_override'] = $lang;
+	}
+	$out = lh_ui_render( $name );
+	if ( null === $prev ) {
+		unset( $GLOBALS['lh_lang_override'] );
+	} else {
+		$GLOBALS['lh_lang_override'] = $prev;
+	}
+	return $out;
+}
+
+function lh_ui_render( $name ) {
 	$en = lh_is_en();
 	$people = lh_ui_people();
 	switch ( $name ) {
@@ -123,7 +138,7 @@ function lh_ui( $name ) {
 
 		case 'stage':
 			return '<div class="lh-ui lh-ui-stage" aria-hidden="true" data-scene="1"><div class="lh-ui-win">' . lh_ui_bar( lh_offer()['mechanism'], $en ? 'Step 1 of 3' : 'Paso 1 de 3' )
-				. '<div class="lh-scenes">' . lh_ui( 'scene-1' ) . lh_ui( 'scene-2' ) . lh_ui( 'scene-3' ) . '</div></div>' . lh_ui_cap() . '</div>';
+				. '<div class="lh-scenes">' . lh_ui_render( 'scene-1' ) . lh_ui_render( 'scene-2' ) . lh_ui_render( 'scene-3' ) . '</div></div>' . lh_ui_cap() . '</div>';
 
 		/* Small loops for the deliverable cards. */
 		case 'mini-ads':
@@ -176,9 +191,9 @@ function lh_ui( $name ) {
 				'box'   => '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
 			);
 			$steps = $en
-				? array( array( 'ad', 'Ads', 'Only in your area' ), array( 'form', 'Pre-qualifying form', 'Budget, project, timeline' ), array( 'check', 'Pre-qualified homeowner', 'Owner in your area' ), array( 'mail', 'Instant alert', 'Straight to your email' ),
+				? array( array( 'ad', 'Ads', 'Only in your area' ), array( 'form', 'They answer a few questions', 'What they want, what they can spend' ), array( 'check', 'A customer ready to talk', 'Lives in your area' ), array( 'mail', 'You get a heads-up', 'Right away, by email' ),
 					array( 'phone', 'You call', 'You know what they want' ), array( 'home', 'In-home estimate', 'On your calendar' ), array( 'doc', 'Proposal', 'With follow-up' ), array( 'deal', 'Closed sale', '' ), array( 'box', 'Install', '' ) )
-				: array( array( 'ad', 'Anuncios', 'Solo en tu zona' ), array( 'form', 'Formulario de prefiltro', 'Presupuesto, proyecto, plazo' ), array( 'check', 'Homeowner prefiltrado', 'Dueño en tu zona' ), array( 'mail', 'Aviso inmediato', 'Directo a tu correo' ),
+				: array( array( 'ad', 'Anuncios', 'Solo en tu zona' ), array( 'form', 'Responden unas preguntas', 'Qué quieren y cuánto pueden gastar' ), array( 'check', 'Un cliente listo para hablar', 'Vive en tu zona' ), array( 'mail', 'Te avisamos', 'Al instante, a tu correo' ),
 					array( 'phone', 'Lo llamas', 'Ya sabes qué quiere' ), array( 'home', 'Estimate en casa', 'En tu calendario' ), array( 'doc', 'Propuesta', 'Con seguimiento' ), array( 'deal', 'Venta cerrada', '' ), array( 'box', 'Instalación', '' ) );
 			$n     = count( $steps );
 			$nodes = '';

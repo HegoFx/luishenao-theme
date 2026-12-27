@@ -7,11 +7,11 @@
  */
 $lh_items = array(
 	'You know before you drive over: is it in your zone, what\'s the budget, what product.',
-	'You get an alert the moment a homeowner books.',
-	'Every homeowner gets a quick follow-up until the estimate is on your calendar.',
+	'You get an alert the moment someone books.',
+	'Everyone gets quick messages until the visit is on your calendar.',
 	'Every quote you send gets reminders, so none is forgotten.',
-	'Your calendar is connected to your Google Calendar, with automatic reminders for the homeowner.',
-	'Every homeowner sits on a simple board by stage, so you always see where each one is.',
+	'Visits show up in your Google Calendar and the customer gets reminders automatically.',
+	'You see everyone on a simple board, by stage, so you know where each one is.',
 	'I check the numbers every 7 to 10 days and send you a monthly report in plain language.',
 	'{ads} new ads every month, with fresh angles. What doesn\'t work gets turned off.',
 );
@@ -37,11 +37,7 @@ $lh_icons = array( 'mini-check', 'mini-mail', 'mini-cal', 'mini-quote', 'mini-ca
 
 <!-- wp:group {"className":"lh-gains-grid lh-get"} -->
 <div class="wp-block-group lh-gains-grid lh-get"><?php foreach ( $lh_items as $i => $g ) : ?><!-- wp:group {"className":"lh-card lh-gain lh-r-card"} -->
-<div class="wp-block-group lh-card lh-gain lh-r-card"><!-- wp:html -->
-<?php echo lh_ui( $lh_icons[ $i ] ?? '' ); ?>
-<!-- /wp:html -->
-
-<!-- wp:paragraph {"className":"is-style-label"} -->
+<div class="wp-block-group lh-card lh-gain lh-r-card"><!-- wp:paragraph {"className":"is-style-label"} -->
 <p class="is-style-label"><?php printf( '%02d', $i + 1 ); ?></p>
 <!-- /wp:paragraph -->
 

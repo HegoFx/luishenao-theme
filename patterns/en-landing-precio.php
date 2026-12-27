@@ -37,7 +37,7 @@ $lh_p = lh_pricing();
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><?php echo lh_f( 'Founder rate only for the first {spots_total} businesses. After that, the regular value is {regular} a month.' ); ?></p>
+<p><?php echo lh_f( 'Founder rate only for the first {spots_total} businesses, with no closing date. Once the spots are filled, the founder rate is removed and the price becomes the regular value of {regular} a month.' ); ?></p>
 <!-- /wp:paragraph -->
 
 

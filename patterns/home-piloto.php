@@ -7,11 +7,11 @@
  */
 $lh_items = array(
 	'Sabes antes de manejar hasta allá: si está en tu zona, qué presupuesto tiene y qué producto quiere.',
-	'Te llega un aviso en el momento en que un homeowner agenda.',
-	'Cada homeowner recibe seguimiento rápido hasta que el estimate queda en tu calendario.',
+	'Te llega un aviso en el momento en que alguien agenda.',
+	'Cada persona recibe mensajes rápidos hasta que la visita queda en tu calendario.',
 	'Cada propuesta que mandas tiene recordatorios, para que ninguna se olvide.',
-	'Tu agenda queda conectada a tu Google Calendar, con recordatorios automáticos para el homeowner.',
-	'Cada homeowner aparece en un tablero simple por etapa, así siempre ves en qué va cada uno.',
+	'Las visitas aparecen en tu Google Calendar y el cliente recibe recordatorios solos.',
+	'Ves a cada persona en un tablero simple, por etapa, para saber en qué va.',
 	'Reviso los números cada 7 a 10 días y te mando un reporte mensual en palabras claras.',
 	'{ads} anuncios nuevos cada mes, con ángulos frescos. Lo que no funciona se apaga.',
 );
@@ -37,11 +37,7 @@ $lh_icons = array( 'mini-check', 'mini-mail', 'mini-cal', 'mini-quote', 'mini-ca
 
 <!-- wp:group {"className":"lh-gains-grid lh-get"} -->
 <div class="wp-block-group lh-gains-grid lh-get"><?php foreach ( $lh_items as $i => $g ) : ?><!-- wp:group {"className":"lh-card lh-gain lh-r-card"} -->
-<div class="wp-block-group lh-card lh-gain lh-r-card"><!-- wp:html -->
-<?php echo lh_ui( $lh_icons[ $i ] ?? '' ); ?>
-<!-- /wp:html -->
-
-<!-- wp:paragraph {"className":"is-style-label"} -->
+<div class="wp-block-group lh-card lh-gain lh-r-card"><!-- wp:paragraph {"className":"is-style-label"} -->
 <p class="is-style-label"><?php printf( '%02d', $i + 1 ); ?></p>
 <!-- /wp:paragraph -->
 
@@ -71,7 +67,7 @@ $lh_icons = array( 'mini-check', 'mini-mail', 'mini-cal', 'mini-quote', 'mini-ca
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><?php echo lh_f( 'Ajuste de tu perfil de Google Maps (solo los primeros {spots_total} negocios).' ); ?></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Tu tablero de clientes (CRM) incluido el primer año.</li>
+<li>Tu tablero de clientes incluido el primer año.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group -->

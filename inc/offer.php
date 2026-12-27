@@ -4,7 +4,7 @@
  * Lo usan los patterns, seo.php (JSON-LD y llms.txt) y la página de gracias.
  *
  * Un solo precio de fundador (sin escalera), cupos reales. Para cambiar cupos: edita 'spots_taken'
- * y haz push; el deploy vuelve a armar las páginas (content-sync). Un valor vacío ('') en contacto,
+ * y haz push (con todos los cupos tomados el precio pasa solo al valor regular; el cierre no tiene fecha); el deploy vuelve a armar las páginas (content-sync). Un valor vacío ('') en contacto,
  * videos o calendario OCULTA ese bloque; nunca se inventa un dato.
  */
 
@@ -64,10 +64,13 @@ function lh_offer() {
 function lh_pricing() {
 	$o    = lh_offer();
 	$left = max( 0, $o['spots_total'] - $o['spots_taken'] );
+	// Cierre sin fecha: cuando se llenan los cupos, la tarifa de fundador se retira y queda el valor regular.
+	$open = $left > 0;
 	return array(
-		'tier' => array( 'price' => $o['price'] ),
-		'size' => $o['spots_total'],
-		'left' => $left,
+		'tier'    => array( 'price' => $open ? $o['price'] : $o['regular_price'] ),
+		'size'    => $o['spots_total'],
+		'left'    => $left,
+		'founder' => $open,
 	);
 }
 
