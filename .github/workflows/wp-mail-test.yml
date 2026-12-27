@@ -1,0 +1,41 @@
+# Prueba de correo del staging: manda UN correo de prueba al correo de administrador del sitio y dice si WordPress lo entregó al servidor.
+# Solo a mano (workflow_dispatch). No cambia nada en la base ni en archivos. No imprime el correo.
+name: Prueba de correo (staging)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  mail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configurar SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          for i in 1 2 3 4 5; do
+            ssh-keyscan -T 15 -p "${{ secrets.SSH_PORT }}" "${{ secrets.SSH_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ] && break
+            echo "ssh-keyscan intento $i falló, reintentando..."; sleep $((i * 5))
+          done
+          [ -s ~/.ssh/known_hosts ]
+
+      - name: Enviar correo de prueba
+        env:
+          THEME_PATH: ${{ secrets.THEME_PATH }}
+        run: |
+          ssh -p "${{ secrets.SSH_PORT }}" -i ~/.ssh/id_ed25519 \
+            "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" \
+            "THEME_PATH='$THEME_PATH' bash -s" <<'EOF'
+          set +e
+          WP_ROOT="$(cd "$THEME_PATH/../../.." && pwd)"
+          case "$WP_ROOT" in *hostingersite.com/public_html) ;; *) echo "No es el staging: $WP_ROOT"; exit 1 ;; esac
+          command wp --path="$WP_ROOT" --skip-plugins --skip-themes eval '
+            add_action("wp_mail_failed", function($e){ echo "wp_mail_failed: ".$e->get_error_message()."\n"; });
+            $to = get_option("admin_email");
+            echo "Destino configurado: ".($to ? "sí (".substr(strrchr($to,"@"),1).")" : "NO")."\n";
+            echo "Remitente por defecto: wordpress@".preg_replace("/^www\./","",wp_parse_url(home_url(), PHP_URL_HOST))."\n";
+            $ok = wp_mail($to, "Prueba de correo del formulario (closetleadgen.com)", "Si lees esto, el correo del servidor funciona y los leads del formulario te llegarán aquí.");
+            echo "wp_mail devolvió: ".($ok ? "true (entregado al servidor de correo)" : "false")."\n";
+          '
+          EOF

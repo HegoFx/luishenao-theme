@@ -24,7 +24,7 @@
 
 <!-- wp:buttons {"className":"lh-r lh-hero-ctas"} -->
 <div class="wp-block-buttons lh-r lh-hero-ctas"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#book">Book a short call →</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#book">Request a short call →</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 

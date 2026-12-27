@@ -26,10 +26,11 @@ function lh_offer() {
 		'zone_miles'   => 20,
 		'ads_per_month' => 4,
 
-		// Todo botón de la landing abre el mismo formulario (#agendar). URLs de GoHighLevel. [CONFIRM]
-		// Si 'form' está vacío se muestra solo 'calendar'; si ambos están vacíos, un aviso neutro.
-		'form'         => '', // src del iframe del formulario "Agenda una llamada corta"
-		'calendar'     => '', // src del iframe del calendario (aparece al enviar el formulario)
+		// Todo botón de la landing lleva al cierre (#agendar / #book). Hoy es el formulario propio de WordPress (inc/form.php):
+		// guarda cada envío (menú Leads) y avisa al correo del administrador del sitio.
+		// Para pasar a GoHighLevel basta llenar una URL: 'form' manda; si está vacío se usa 'calendar'; si ambos están vacíos, el formulario propio.
+		'form'         => '', // src del iframe del formulario de GHL
+		'calendar'     => '', // src del iframe del calendario de GHL
 		'consent'      => array( 'es' => '', 'en' => '' ), // [CONFIRM] texto de consentimiento; vacío = texto neutro
 
 		// Contacto: vacío = no se muestra. Sin WhatsApp en ninguna página.

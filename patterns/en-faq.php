@@ -40,7 +40,7 @@ $lh_faq = array(
 <p><?php echo esc_html( lh_f( $q[1] ) ); ?><?php if ( $q[2] ) : ?> By the way, <?php echo esc_html( lh_f( $q[2] ) ); ?><?php endif; ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"lh-faq-go"} -->
-<p class="lh-faq-go"><a href="<?php echo esc_attr( $lh_go ); ?>">Ready? Book a short call</a></p>
+<p class="lh-faq-go"><a href="<?php echo esc_attr( $lh_go ); ?>">Ready? Request a short call</a></p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details --><?php endforeach; ?></div>
 <!-- /wp:group --></div>

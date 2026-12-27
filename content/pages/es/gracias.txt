@@ -1,16 +1,16 @@
 ---
-title: Quedó agendado
-excerpt: Tu llamada corta quedó en mi calendario. Qué pasa ahora y qué tener a mano para que rinda.
+title: Recibí tus datos
+excerpt: Ya tengo tu solicitud de llamada corta. Qué pasa ahora y qué tener a mano para que rinda.
 pair: thanks
 ---
-Nos vemos en la llamada. Si te surge algo, te escribo al correo que me diste. Te llega la confirmación y los recordatorios por correo, y no tienes que hacer nada más por ahora.
+Gracias. Recibí tus datos y te escribo personalmente al correo que me diste para acordar una hora para la llamada corta. No tienes que hacer nada más por ahora.
 
 [lh_contacto]
 
 ## Qué pasa ahora
 
-1. Antes de la llamada reviso tu negocio: tu zona, tus reseñas y el tipo de closets que haces.
-2. En la llamada hablamos de tu zona, tus proyectos y cuánto inviertes hoy en anuncios.
+1. Reviso tu negocio: tu zona, tus reseñas y el tipo de closets que haces.
+2. Te escribo para acordar la hora. En la llamada hablamos de tu zona, tus proyectos y cuánto inviertes hoy en anuncios.
 3. Si encaja, te explico cómo arrancaría el Estimates Flow en tu negocio. Si no encaja, te lo digo.
 
 ## Para que la llamada rinda

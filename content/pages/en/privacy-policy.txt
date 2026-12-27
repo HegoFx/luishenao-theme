@@ -1,17 +1,17 @@
 ---
 title: Privacy Policy
-excerpt: What data I collect when you book a call or visit this site, what I use it for and how to ask me to delete it.
+excerpt: What data I collect when you request a call or visit this site, what I use it for and how to ask me to delete it.
 pair: privacy
 ---
-Last updated: October 20, 2026.
+Last updated: December 27, 2026.
 
 This site belongs to Luis Henao, who provides Meta Ads services for custom closet companies in the United States. This page explains, in plain English, what data I collect, what I use it for and what rights you have.
 
 ## What I collect
 
-- **Information you give me** when you fill out a form or book a call: your name, company name, mobile number, the state you operate in and details about your business, such as how many closets you sell a month.
+- **Information you give me** when you fill out the form on this site: your name, business name, email, phone and city. Each submission is saved in this website's admin and emailed to me; only I see it.
 - **Browsing data**: pages you visit, device and browser type, and which ad or site sent you here. This is collected with cookies and similar technologies.
-- **Conversations**: messages we exchange by text, phone, Messenger, Instagram or email.
+- **Conversations**: messages we exchange by email, phone or social media direct messages.
 
 ## How I use it
 
@@ -27,7 +27,7 @@ I use providers that process data on my behalf, under their own security policie
 
 - **Meta** (Facebook and Instagram): the Meta Pixel and Conversions API record visits, bookings and form submissions to measure ads.
 - **Google** (Google Ads and Google Analytics): measures visits and which ad brought each contact.
-- **GoHighLevel**: stores contact details, bookings and conversations.
+- **GoHighLevel**: stores contact details and conversations if we end up working together.
 - **Hostinger**: hosts this website.
 
 ## Cookies
