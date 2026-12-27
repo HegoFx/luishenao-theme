@@ -191,9 +191,9 @@ function lh_ui_render( $name ) {
 				'box'   => '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
 			);
 			$steps = $en
-				? array( array( 'ad', 'Ads', 'Only in your area' ), array( 'form', 'Pre-qualifying form', 'Budget, project, timeline' ), array( 'check', 'Pre-qualified homeowner', 'Owner in your area' ), array( 'mail', 'Instant alert', 'Straight to your email' ),
+				? array( array( 'ad', 'Ads', 'Only in your area' ), array( 'form', 'They answer a few questions', 'What they want, what they can spend' ), array( 'check', 'A customer ready to talk', 'Lives in your area' ), array( 'mail', 'You get a heads-up', 'Right away, by email' ),
 					array( 'phone', 'You call', 'You know what they want' ), array( 'home', 'In-home estimate', 'On your calendar' ), array( 'doc', 'Proposal', 'With follow-up' ), array( 'deal', 'Closed sale', '' ), array( 'box', 'Install', '' ) )
-				: array( array( 'ad', 'Anuncios', 'Solo en tu zona' ), array( 'form', 'Formulario de prefiltro', 'Presupuesto, proyecto, plazo' ), array( 'check', 'Homeowner prefiltrado', 'Dueño en tu zona' ), array( 'mail', 'Aviso inmediato', 'Directo a tu correo' ),
+				: array( array( 'ad', 'Anuncios', 'Solo en tu zona' ), array( 'form', 'Responden unas preguntas', 'Qué quieren y cuánto pueden gastar' ), array( 'check', 'Un cliente listo para hablar', 'Vive en tu zona' ), array( 'mail', 'Te avisamos', 'Al instante, a tu correo' ),
 					array( 'phone', 'Lo llamas', 'Ya sabes qué quiere' ), array( 'home', 'Estimate en casa', 'En tu calendario' ), array( 'doc', 'Propuesta', 'Con seguimiento' ), array( 'deal', 'Venta cerrada', '' ), array( 'box', 'Instalación', '' ) );
 			$n     = count( $steps );
 			$nodes = '';
