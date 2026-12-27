@@ -22,7 +22,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"is-style-label"} -->
-<p class="is-style-label"><?php $lh_p = lh_pricing(); echo null === $lh_p['left'] ? 'Cupos abiertos' : esc_html( sprintf( 'Cupos a %s: %d', lh_usd( $lh_p['tier']['price'] ), $lh_p['left'] ) ); ?></p>
+<p class="is-style-label"><?php $lh_p = lh_pricing(); echo esc_html( $lh_p['founder'] ? sprintf( 'Tarifa de fundador para los primeros %d', $lh_p['size'] ) : 'Cupos de fundador completos' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -59,7 +59,7 @@
 <!-- /wp:buttons -->
 
 <!-- wp:paragraph {"className":"is-style-label lh-note"} -->
-<p class="is-style-label lh-note"><?php echo esc_html( 'Precio de fundador ' . lh_usd( lh_pricing()['tier']['price'] ) . '/mes · 3 garantías por escrito · Todo es tuyo' ); ?></p>
+<p class="is-style-label lh-note"><?php echo esc_html( ( lh_pricing()['founder'] ? 'Precio de fundador ' : 'Precio ' ) . lh_usd( lh_pricing()['tier']['price'] ) . '/mes · 3 garantías por escrito · Todo es tuyo' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
