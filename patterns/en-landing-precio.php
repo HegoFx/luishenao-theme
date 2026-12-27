@@ -47,7 +47,7 @@ $lh_p = lh_pricing();
 
 <!-- wp:buttons {"className":"lh-full"} -->
 <div class="wp-block-buttons lh-full"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#book">Book a short call →</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#book">Request a short call →</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->

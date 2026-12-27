@@ -1,16 +1,16 @@
 ---
-title: You're booked
-excerpt: Your short call is on my calendar. What happens next and what to have ready so it is worth your time.
+title: Got your details
+excerpt: I have your request for a short call. What happens next and what to have ready so it is worth your time.
 pair: thanks
 ---
-I'll see you on the call. If something comes up, I'll write to you at the email you gave. You will get the confirmation and reminders by email, and there is nothing else to do for now.
+Thank you. I got your details and I'll write to you personally at the email you gave to agree on a time for the short call. There is nothing else to do for now.
 
 [lh_contacto]
 
 ## What happens next
 
-1. Before the call I look at your business: your area, your reviews and the kind of closets you build.
-2. On the call we talk about your area, your projects and what you spend on ads today.
+1. I look at your business: your area, your reviews and the kind of closets you build.
+2. I write to you to agree on a time. On the call we talk about your area, your projects and what you spend on ads today.
 3. If it is a fit, I walk you through how the Estimates Flow would start for your business. If it is not, I will tell you.
 
 ## To make the call worth it

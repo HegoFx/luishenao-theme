@@ -32,6 +32,8 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_script( 'lh-mode', "$uri/js/mode.js", array( 'lh-ui' ), $ver, array( 'strategy' => 'defer', 'in_footer' => true ) );
 	// Ad click IDs and UTMs → GoHighLevel forms (docs/tracking.md). In the head, so it tags the embeds as soon as the page is parsed.
 	wp_enqueue_script( 'lh-track', "$uri/js/track.js", array(), $ver, array( 'strategy' => 'defer' ) );
+	// Own contact form of the closing section (inc/form.php).
+	wp_enqueue_script( 'lh-form', "$uri/js/form.js", array(), $ver, array( 'strategy' => 'defer', 'in_footer' => true ) );
 
 	wp_enqueue_script( 'gsap', "$uri/vendor/gsap.min.js", array(), '3.12.5', array( 'strategy' => 'defer', 'in_footer' => true ) );
 	wp_enqueue_script( 'gsap-st', "$uri/vendor/ScrollTrigger.min.js", array( 'gsap' ), '3.12.5', array( 'strategy' => 'defer', 'in_footer' => true ) );
@@ -205,6 +207,7 @@ function lh_img( $file ) {
 require get_theme_file_path( 'inc/offer.php' );
 require get_theme_file_path( 'inc/ui.php' );
 require get_theme_file_path( 'inc/seo.php' );
+require get_theme_file_path( 'inc/form.php' );
 
 /**
  * [lh_contacto]: correo e Instagram desde inc/offer.php, solo si están llenos (sin WhatsApp en la página).

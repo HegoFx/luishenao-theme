@@ -1,17 +1,17 @@
 ---
 title: Política de privacidad
-excerpt: Qué datos recojo cuando agendas una llamada o visitas este sitio, para qué los uso y cómo puedes pedir que los borre.
+excerpt: Qué datos recojo cuando solicitas una llamada o visitas este sitio, para qué los uso y cómo puedes pedir que los borre.
 pair: privacy
 ---
-Última actualización: 20 de octubre de 2026.
+Última actualización: 27 de diciembre de 2026.
 
 Este sitio pertenece a Luis Henao, que ofrece servicios de publicidad en Meta Ads para negocios de custom closets en Estados Unidos. En esta página explico, en palabras simples, qué datos recojo, para qué los uso y qué derechos tienes.
 
 ## Qué datos recojo
 
-- **Datos que tú me das** al llenar un formulario o agendar una llamada: nombre, nombre del negocio, número de teléfono o WhatsApp, estado donde operas y datos sobre tu negocio, como cuántos closets vendes al mes.
+- **Datos que tú me das** al llenar el formulario de este sitio: nombre, nombre del negocio, correo, teléfono y ciudad. Cada envío se guarda en el administrador de este sitio web y me llega por correo; solo yo lo veo.
 - **Datos de navegación**: páginas que visitas, tipo de dispositivo y navegador, y de qué anuncio o sitio llegaste. Se recogen con cookies y tecnologías similares.
-- **Conversaciones**: los mensajes que intercambiamos por WhatsApp, SMS, Messenger, Instagram o correo.
+- **Conversaciones**: los mensajes que intercambiamos por correo, teléfono o mensajes directos de redes sociales.
 
 ## Para qué los uso
 
@@ -27,9 +27,8 @@ Uso proveedores que procesan datos en mi nombre y bajo sus propias políticas de
 
 - **Meta** (Facebook e Instagram): el Píxel de Meta y la API de Conversiones registran visitas y envíos de formulario para medir los anuncios.
 - **Google** (Google Ads y Google Analytics): mide visitas y qué anuncio trajo cada contacto.
-- **GoHighLevel**: guarda los datos de contacto y las conversaciones.
+- **GoHighLevel**: guarda los datos de contacto y las conversaciones si llegamos a trabajar juntos.
 - **Hostinger**: aloja este sitio web.
-- **WhatsApp**, cuando prefieres que hablemos por ahí.
 
 ## Cookies
 

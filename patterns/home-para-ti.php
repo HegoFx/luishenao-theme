@@ -3,7 +3,7 @@
  * Title: Home · Para quién es
  * Slug: luishenao/home-para-ti
  * Categories: lh-home, lh-secciones
- * Description: Para quién sí, para quién no y razones para agendar (copy v2).
+ * Description: Para quién sí, para quién no y razones para solicitar una llamada (copy v2).
  */
 ?>
 <!-- wp:group {"tagName":"section","align":"full","anchor":"para-ti","className":"lh-sec lh-fit"} -->
@@ -53,7 +53,7 @@
 <!-- wp:group {"className":"lh-fr-wrap"} -->
 <div class="wp-block-group lh-fr-wrap"><!-- wp:group {"className":"lh-card lh-r-card lh-franklin"} -->
 <div class="wp-block-group lh-card lh-r-card lh-franklin"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Razones para agendar una llamada corta</h3>
+<h3 class="wp-block-heading">Razones para solicitar una llamada corta</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"className":"lh-checks"} -->
