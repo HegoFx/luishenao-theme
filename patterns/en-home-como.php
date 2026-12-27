@@ -42,7 +42,7 @@ $lh_steps = array(
 <!-- wp:group {"className":"lh-how-grid"} -->
 <div class="wp-block-group lh-how-grid"><!-- wp:group {"className":"lh-how-stage"} -->
 <div class="wp-block-group lh-how-stage"><!-- wp:html -->
-<?php echo lh_ui( 'stage' ); ?>
+<?php echo lh_ui( 'stage', 'en' ); ?>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
@@ -69,7 +69,7 @@ $lh_steps = array(
 <!-- /wp:group -->
 
 <!-- wp:html -->
-<div class="lh-ui lh-step-scene" aria-hidden="true"><div class="lh-ui-win"><?php echo lh_ui( 'scene-' . ( $lh_i + 1 ) ); ?></div></div>
+<div class="lh-ui lh-step-scene" aria-hidden="true"><div class="lh-ui-win"><?php echo lh_ui( 'scene-' . ( $lh_i + 1 ), 'en' ); ?></div></div>
 <!-- /wp:html --></div>
 <!-- /wp:group --><?php endforeach; ?></div>
 <!-- /wp:group --></div>

@@ -33,7 +33,7 @@
 <!-- /wp:group -->
 
 <!-- wp:html -->
-<?php echo lh_ui( 'flow' ); ?>
+<?php echo lh_ui( 'flow', 'en' ); ?>
 <!-- /wp:html -->
 
 <!-- wp:paragraph {"className":"lh-intro lh-seed lh-r"} -->

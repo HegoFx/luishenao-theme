@@ -38,7 +38,7 @@ $lh_icons = array( 'mini-check', 'mini-mail', 'mini-cal', 'mini-quote', 'mini-ca
 <!-- wp:group {"className":"lh-gains-grid lh-get"} -->
 <div class="wp-block-group lh-gains-grid lh-get"><?php foreach ( $lh_items as $i => $g ) : ?><!-- wp:group {"className":"lh-card lh-gain lh-r-card"} -->
 <div class="wp-block-group lh-card lh-gain lh-r-card"><!-- wp:html -->
-<?php echo lh_ui( $lh_icons[ $i ] ?? '' ); ?>
+<?php echo lh_ui( $lh_icons[ $i ] ?? '', 'en' ); ?>
 <!-- /wp:html -->
 
 <!-- wp:paragraph {"className":"is-style-label"} -->

@@ -25,7 +25,7 @@
 <!-- /wp:group -->
 
 <!-- wp:html -->
-<?php echo lh_ui( 'funnel' ); ?>
+<?php echo lh_ui( 'funnel', 'en' ); ?>
 <!-- /wp:html -->
 
 <!-- wp:group {"className":"lh-pains is-3"} -->

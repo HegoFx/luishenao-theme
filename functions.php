@@ -136,6 +136,10 @@ add_action( 'init', function () {
  * and templates. English versions live next to the Spanish ones as *-en / en-* files.
  */
 function lh_is_en() {
+	// content-sync renders patterns from WP-CLI, where Polylang has no current language: lh_ui() sets this so English patterns stay English.
+	if ( isset( $GLOBALS['lh_lang_override'] ) ) {
+		return 'en' === $GLOBALS['lh_lang_override'];
+	}
 	return function_exists( 'pll_current_language' ) && 'en' === pll_current_language( 'slug' );
 }
 

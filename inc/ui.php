@@ -41,9 +41,24 @@ function lh_ui_lead_card( $p ) {
 }
 
 /**
- * Returns the markup of one illustration.
+ * Returns the markup of one illustration. $lang ('es' or 'en') forces the language: patterns are rendered
+ * once by content-sync (no Polylang language there) and stored, so English patterns must pass 'en'.
  */
-function lh_ui( $name ) {
+function lh_ui( $name, $lang = '' ) {
+	$prev = $GLOBALS['lh_lang_override'] ?? null;
+	if ( $lang ) {
+		$GLOBALS['lh_lang_override'] = $lang;
+	}
+	$out = lh_ui_render( $name );
+	if ( null === $prev ) {
+		unset( $GLOBALS['lh_lang_override'] );
+	} else {
+		$GLOBALS['lh_lang_override'] = $prev;
+	}
+	return $out;
+}
+
+function lh_ui_render( $name ) {
 	$en = lh_is_en();
 	$people = lh_ui_people();
 	switch ( $name ) {
@@ -123,7 +138,7 @@ function lh_ui( $name ) {
 
 		case 'stage':
 			return '<div class="lh-ui lh-ui-stage" aria-hidden="true" data-scene="1"><div class="lh-ui-win">' . lh_ui_bar( lh_offer()['mechanism'], $en ? 'Step 1 of 3' : 'Paso 1 de 3' )
-				. '<div class="lh-scenes">' . lh_ui( 'scene-1' ) . lh_ui( 'scene-2' ) . lh_ui( 'scene-3' ) . '</div></div>' . lh_ui_cap() . '</div>';
+				. '<div class="lh-scenes">' . lh_ui_render( 'scene-1' ) . lh_ui_render( 'scene-2' ) . lh_ui_render( 'scene-3' ) . '</div></div>' . lh_ui_cap() . '</div>';
 
 		/* Small loops for the deliverable cards. */
 		case 'mini-ads':
