@@ -17,7 +17,7 @@ $lh_diffs = array(
 <!-- wp:group {"tagName":"section","align":"full","anchor":"about","className":"lh-sec lh-why"} -->
 <section id="about" class="wp-block-group alignfull lh-sec lh-why"><!-- wp:group {"className":"lh-wrap lh-why-grid"} -->
 <div class="wp-block-group lh-wrap lh-why-grid"><!-- wp:image {"sizeSlug":"large","className":"lh-ph lh-r-img lh-why-img"} -->
-<figure class="wp-block-image size-large lh-ph lh-r-img lh-why-img"><img src="<?php echo lh_img( 'luis-retrato.webp' ); ?>" alt="Portrait of Luis Henao"/></figure>
+<figure class="wp-block-image size-large lh-ph lh-r-img lh-why-img"><img src="<?php echo lh_img( 'luis-retrato-2.webp' ); ?>" alt="Portrait of Luis Henao"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group -->

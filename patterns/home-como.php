@@ -42,7 +42,7 @@ $lh_steps = array(
 <!-- wp:group {"className":"lh-how-grid"} -->
 <div class="wp-block-group lh-how-grid"><!-- wp:group {"className":"lh-how-stage"} -->
 <div class="wp-block-group lh-how-stage"><!-- wp:html -->
-<figure class="lh-how-photo lh-r-img"><img src="<?php echo lh_img( 'homeowners-closet.webp' ); ?>" alt="" loading="lazy" decoding="async" width="900" height="600"></figure>
+<figure class="lh-how-photo lh-r-img" data-scene="1"><img class="lh-how-img is-on" src="<?php echo lh_img( 'paso-zona.webp' ); ?>" alt="Celular en un showroom de closets mostrando un mapa de la zona" loading="lazy" decoding="async" width="1200" height="675"><img class="lh-how-img" src="<?php echo lh_img( 'paso-anuncios.webp' ); ?>" alt="Aro de luz y celular grabando un cajón de closet" loading="lazy" decoding="async" width="1200" height="675"><img class="lh-how-img" src="<?php echo lh_img( 'paso-numeros.webp' ); ?>" alt="Escritorio con calculadora y libreta de números" loading="lazy" decoding="async" width="1200" height="675"></figure>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
