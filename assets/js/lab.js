@@ -108,6 +108,16 @@
 		}));
 	}
 
+	/* ---------- "Cómo" photos: one per step, follows the step in view ---------- */
+	const howPhoto = document.querySelector('.lh-how-photo');
+	if (howPhoto) {
+		const howImgs = howPhoto.querySelectorAll('.lh-how-img');
+		document.querySelectorAll('.lh-how .lh-step').forEach((step, k) => ScrollTrigger.create({
+			trigger: step, start: 'top 55%', end: 'bottom 55%',
+			onToggle(self) { if (self.isActive) howImgs.forEach((im, j) => im.classList.toggle('is-on', j === k)); },
+		}));
+	}
+
 	if (!motion) {
 		document.querySelectorAll('.lh-tl-count b').forEach(b => b.textContent = b.dataset.count);
 		document.querySelectorAll('.lh-ui-timeline').forEach(t => { t.style.setProperty('--p', 1); t.querySelectorAll('li').forEach(l => l.classList.add('is-hit')); });
