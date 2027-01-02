@@ -201,7 +201,12 @@ function lh_list( array $items, $class = 'lh-checks' ) {
  * URL of a theme image, for use inside patterns.
  */
 function lh_img( $file ) {
-	return esc_url( get_theme_file_uri( "assets/img/$file" ) );
+	$url  = get_theme_file_uri( "assets/img/$file" );
+	$path = get_theme_file_path( "assets/img/$file" );
+	if ( file_exists( $path ) ) {
+		$url = add_query_arg( 'v', filemtime( $path ), $url );
+	}
+	return esc_url( $url );
 }
 
 require get_theme_file_path( 'inc/offer.php' );
